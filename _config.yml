@@ -27,4 +27,5 @@ defaults:
 
 exclude:
   - README.md
+  - LICENSE.md
   - WRITING-GUIDE.md

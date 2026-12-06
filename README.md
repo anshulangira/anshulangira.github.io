@@ -1,45 +1,27 @@
-# Anshul Angira — personal website (ready to deploy)
+# anshulangira.github.io
 
-This folder is a complete, self-contained website. Every page is a single HTML
-file with all fonts, styles, and scripts baked in — no build step, no
-dependencies. Just upload it.
+Personal site of **Anshul Angira**, Senior Project Scientist, Net Zero India, School of Public Policy, IIT Delhi. Policy research on energy, water and transport.
 
-## Files
-- `index.html` — Home
-- `about.html` — About + skills
-- `research.html` — Publications & ongoing work
-- `projects.html` — Projects (with category filter)
-- `experience.html` — Experience & education
-- `contact.html` — Contact + message form
-- `files/cv.pdf` — your CV (linked from the "Download CV" button)
+**Live site:** https://anshulangira.github.io
 
-Keep the `files/` folder next to the HTML files.
+## What's here
 
----
+| Path | What it is |
+|---|---|
+| `/` and `*.html` | Portfolio pages: about, research, projects, experience, contact |
+| `/tracker/` | **India Agricultural Electricity & Irrigation Tracker**: state-by-state data on farm electricity, irrigation pumps, PM-KUSUM solar pumps and groundwater stress, built only from published government sources |
+| `/tracker/data/` | The tracker's data (`data.csv`), indicator definitions (`indicators.csv`) and sources (`sources.csv`) |
+| `/blog/` | Writing: notes and commentary |
+| `_layouts/`, `assets/`, `_config.yml` | Blog and tracker templates, built by GitHub Pages (Jekyll) |
 
-## Deploy on GitHub Pages (free)
+## Using the tracker data
 
-1. Create a free account at github.com.
-2. Make a new repository named **`anshulangira.github.io`**
-   (use your exact GitHub username — this gives you the clean address
-   `https://anshulangira.github.io`).
-3. On the repo page: **Add file → Upload files**. Drag in everything from this
-   folder, including the `files` folder. Commit.
-4. Go to **Settings → Pages**. Under "Build and deployment", set
-   **Source = Deploy from a branch**, **Branch = main**, **Folder = / (root)**.
-   Save.
-5. Wait ~1 minute, then open **https://anshulangira.github.io**. Done.
+Every value carries a source ID and year; see `tracker/data/sources.csv` and the [methodology page](https://anshulangira.github.io/tracker/methodology.html). Suggested citation:
 
-(Alternatives that work the same way with drag-and-drop: Netlify Drop —
-app.netlify.com/drop — or Cloudflare Pages.)
+> Angira, A. (2026). *India Agricultural Electricity and Irrigation Tracker*, v1. https://anshulangira.github.io/tracker/
 
----
+Found an error? Open an issue or email anshulangira2@gmail.com.
 
-## Editing later
+## Licence
 
-- **Contact form:** make a free account at formspree.io and, in `contact.html`,
-  replace `YOUR_FORM_ID` in the form's `action` with your form code.
-- **GitHub / Google Scholar links & your photo:** these are marked as
-  placeholders. The bundled HTML is minified and awkward to hand-edit, so the
-  easiest path is to send me the links/photo and I'll regenerate the files for
-  you. The editable source lives in the `.dc.html` files one level up.
+Code: MIT. Text and compiled data: CC BY 4.0 (credit the original government sources too). See `LICENSE.md`.
