@@ -15,12 +15,12 @@
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Work+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
 <style>* { box-sizing:border-box; } body { margin:0; }</style>
 <style>
 html { scroll-behavior:smooth; }
 img, svg { max-width:100%; }
-.navlinks a:hover { color:#B5701B !important; }
+.navlinks a:hover { color:#92400E !important; }
 @media (max-width: 860px) {
   [style*="grid-template-columns"] { grid-template-columns: 1fr !important; gap: 28px !important; }
   [style*="padding:18px 48px"] { padding:14px 20px !important; flex-wrap:wrap; gap:10px; }
@@ -29,21 +29,67 @@ img, svg { max-width:100%; }
   h1 { font-size:44px !important; }
   [style*="position:sticky; top:96px"] { position:static !important; }
 }
-.hbtn:hover{background:#2E5D45 !important}</style>
+
+:root{--ink:#1A1C1A;--paper:#F3F0E6;--paper-2:#FAF8F1;--moss:#2F3E32;--slate:#4A584E;--amber:#D97706;--amber-text:#92400E;--rule:#C9C3B0;--night:#181D1A;
+--f-display:'Barlow Condensed',sans-serif;--f-mono:'IBM Plex Mono',monospace;--f-body:'Work Sans',sans-serif}
+body{background:var(--paper)}
+h1,h2,h3{text-transform:uppercase;letter-spacing:.01em;font-weight:600 !important}
+h1{line-height:.95 !important}
+::selection{background:var(--amber);color:var(--ink)}
+.navlinks a{font-family:var(--f-mono);font-size:12px !important;text-transform:uppercase;letter-spacing:.08em}
+.survey-grid{position:absolute;inset:0;pointer-events:none;
+ background-image:linear-gradient(rgba(26,28,26,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(26,28,26,.07) 1px,transparent 1px),
+ linear-gradient(rgba(26,28,26,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(26,28,26,.035) 1px,transparent 1px);
+ background-size:120px 120px,120px 120px,24px 24px,24px 24px;background-position:-1px -1px}
+.survey-tag{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);display:inline-flex;align-items:center;gap:10px;border:1px solid var(--ink);padding:6px 10px;margin-bottom:22px;background:var(--paper)}
+.survey-tag i{display:inline-block;width:7px;height:7px;background:var(--amber)}
+.casefiles{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink);border-left:1px solid var(--ink)}
+.casefile{border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);background:var(--paper-2);display:flex;flex-direction:column}
+.casefile .cf-head{display:flex;justify-content:space-between;gap:10px;font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:9px 18px;border-bottom:1px solid var(--ink);color:var(--ink)}
+.casefile .cf-head .st{display:inline-flex;align-items:center;gap:7px}
+.casefile .cf-head .st i{width:7px;height:7px;background:var(--amber);display:inline-block}
+.casefile .cf-head .st.done i{background:var(--slate)}
+.casefile h3{font-family:var(--f-display);font-size:25px;line-height:1.08;margin:0;padding:16px 18px 14px;color:var(--ink)}
+.casefile table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.55}
+.casefile th{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#56605A;text-align:left;vertical-align:top;width:104px;padding:10px 12px 10px 18px;border-top:1px solid #C9C3B0}
+.casefile td{padding:10px 18px 10px 0;border-top:1px solid #C9C3B0;color:#3A403C;vertical-align:top}
+.casefile td.q{font-style:italic;color:var(--moss)}
+.casefile td ul{margin:0;padding-left:16px}
+.casefile td li{margin:2px 0}
+.casefile .tags{display:flex;flex-wrap:wrap;gap:6px}
+.casefile .tags span{font-family:var(--f-mono);font-size:11px;border:1px solid var(--ink);padding:2px 7px;color:var(--ink)}
+.fbtn{border-radius:0 !important;text-transform:uppercase}
+@media (max-width:860px){
+ .casefiles{grid-template-columns:1fr}
+ .hero-ridge{height:130px !important}
+ .hero-copy{padding-bottom:170px !important;padding-top:48px !important}
+ .survey-coord,.survey-marks,.trig-lbl{display:none}
+ .casefile th{width:84px}
+}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important}}
+@media print{
+ *{color:#000 !important;background:transparent !important;box-shadow:none !important}
+ [aria-hidden="true"],.survey-grid,.navlinks,footer,.tk-tip{display:none !important}
+ [style*="position:sticky"]{position:static !important}
+ a{text-decoration:underline}
+ section{break-inside:avoid-page}
+}
+.hbtn:hover{background:#2F3E32 !important}</style>
 </head>
 <body>
-<div style="background:#F4F1E9; color:#1B2A30; font-family:'IBM Plex Sans',system-ui,sans-serif; min-height:100vh;">
+<div style="background:#F3F0E6; color:#1A1C1A; font-family:'Work Sans',system-ui,sans-serif; min-height:100vh;">
 
   <!-- NAV -->
-  <div style="position:sticky; top:0; z-index:50; background:rgba(244,241,233,0.88); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-bottom:1px solid #DED8C6;">
+  <div style="position:sticky; top:0; z-index:50; background:rgba(243,240,230,0.96); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-bottom:1px solid #1A1C1A;">
     <div style="max-width:1180px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:18px 48px;">
-      <a href="/" style="font-family:'IBM Plex Mono',monospace; font-size:14px; letter-spacing:0.06em; color:#1B2A30; font-weight:500; text-decoration:none;">&#9710; ANSHUL ANGIRA</a>
+      <a href="/" style="font-family:'IBM Plex Mono',monospace; font-size:14px; letter-spacing:0.06em; color:#1A1C1A; font-weight:500; text-decoration:none;">&#9710; ANSHUL ANGIRA</a>
       <div class="navlinks" style="display:flex; gap:26px; font-size:14px;">
         <a href="/" style="color:#56636a; text-decoration:none;">Home</a>
         <a href="/about.html" style="color:#56636a; text-decoration:none;">About</a>
-        <a href="/research.html" style="color:#B5701B; text-decoration:none;">Research</a>
+        <a href="/research.html" style="color:#92400E; text-decoration:none;">Research</a>
         <a href="/projects.html" style="color:#56636a; text-decoration:none;">Projects</a>
         <a href="/experience.html" style="color:#56636a; text-decoration:none;">Experience</a>
+        <a href="/tracker/" style="color:#56636a; text-decoration:none;">Tracker</a>
         <a href="/blog/" style="color:#56636a; text-decoration:none;">Writing</a>
         <a href="/contact.html" style="color:#56636a; text-decoration:none;">Contact</a>
       </div>
@@ -51,89 +97,89 @@ img, svg { max-width:100%; }
   </div>
 
   <!-- PAGE HEADER -->
-  <section style="position:relative; overflow:hidden; border-bottom:1px solid #DED8C6;">
+  <section style="position:relative; overflow:hidden; border-bottom:1px solid #1A1C1A;">
     <div aria-hidden="true" style="position:absolute; inset:0; z-index:0; pointer-events:none;">
-      <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(181,112,27,0.06) 0%, rgba(181,112,27,0) 50%);"></div>
+      <div class="survey-grid"></div>
       <svg viewBox="0 0 1180 200" preserveAspectRatio="none" style="position:absolute; left:0; right:0; bottom:0; width:100%; height:70%;">
-        <path d="M0,200 L0,150 L240,96 L440,150 L640,86 L860,150 L1180,110 L1180,200 Z" fill="#2C3E50" fill-opacity="0.05"/>
-        <path d="M0,200 L0,176 L320,150 L600,182 L880,150 L1180,172 L1180,200 Z" fill="#2E5D45" fill-opacity="0.06"/>
+        <path d="M0,200 L0,150 L240,96 L440,150 L640,86 L860,150 L1180,110 L1180,200 Z" fill="#4A584E" fill-opacity="0.16"/>
+        <path d="M0,200 L0,176 L320,150 L600,182 L880,150 L1180,172 L1180,200 Z" fill="#2F3E32" fill-opacity="0.24"/>
       </svg>
     </div>
     <div style="position:relative; z-index:1; max-width:1180px; margin:0 auto; padding:60px 48px 52px;">
-      <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.13em; text-transform:uppercase; color:#B5701B; margin-bottom:16px;">Research</div>
-      <h1 style="font-family:'Newsreader',serif; font-weight:500; font-size:48px; line-height:1.08; letter-spacing:-0.015em; margin:0 0 14px;">Publications &amp; ongoing work</h1>
+      <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.13em; text-transform:uppercase; color:#92400E; margin-bottom:16px;">Research</div>
+      <h1 style="font-family:'Barlow Condensed',sans-serif; font-weight:500; font-size:48px; line-height:1.08; letter-spacing:-0.015em; margin:0 0 14px;">Publications &amp; ongoing work</h1>
       <p style="font-size:16.5px; color:#4a565c; max-width:60ch; line-height:1.6; margin:0;">Thesis, working papers, and research in progress on energy, climate, and infrastructure.</p>
     </div>
   </section>
 
   <!-- THESIS -->
-  <section style="background:#FBFAF5; border-bottom:1px solid #DED8C6;">
+  <section style="background:#FAF8F1; border-bottom:1px solid #1A1C1A;">
     <div style="max-width:980px; margin:0 auto; padding:56px 48px;">
       <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#9a9382; margin-bottom:22px;">Master&rsquo;s Thesis</div>
       <div style="display:flex; gap:14px; align-items:baseline; flex-wrap:wrap; margin-bottom:8px;">
-        <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#2E5D45; border:1px solid #c5d3ca; background:#eef3ef; padding:3px 9px; border-radius:2px;">Completed · 2026</span>
+        <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#2F3E32; border:1px solid #c5d3ca; background:#eef3ef; padding:3px 9px; border-radius:2px;">Completed · 2026</span>
         <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a;">Master of Public Policy, IIT Delhi</span>
       </div>
-      <h2 style="font-family:'Newsreader',serif; font-weight:500; font-size:30px; line-height:1.2; margin:0 0 18px;">Comparative Analysis of E-Bus Operational Viability in Contrasting Geographies</h2>
+      <h2 style="font-family:'Barlow Condensed',sans-serif; font-weight:500; font-size:30px; line-height:1.2; margin:0 0 18px;">Comparative Analysis of E-Bus Operational Viability in Contrasting Geographies</h2>
       <p style="font-size:16px; line-height:1.75; color:#4a565c; margin:0 0 16px;">This thesis examines the operational and economic viability of electric buses across diverse Indian geographies — metropolitan, hilly, and tier-2 contexts. Using techno-economic modelling and scenario analysis, it identifies the cost drivers, infrastructure requirements, and policy interventions needed for successful e-bus deployment. A bus in the plains of Gujarat faces fundamentally different constraints from one on the Himalayan roads of Himachal Pradesh.</p>
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:28px 44px; margin:24px 0 0;">
         <div>
-          <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:#B5701B; margin-bottom:10px;">Methodology</div>
+          <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:#92400E; margin-bottom:10px;">Methodology</div>
           <ul style="font-size:14.5px; line-height:1.65; color:#4a565c; margin:0; padding-left:18px;"><li>Techno-economic analysis across three geographies</li><li>Total cost of ownership (TCO) modelling</li><li>Comparative case study + semi-structured interviews</li><li>Scenario analysis for policy sensitivity</li></ul>
         </div>
         <div>
-          <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:#B5701B; margin-bottom:10px;">Key findings</div>
+          <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:#92400E; margin-bottom:10px;">Key findings</div>
           <ul style="font-size:14.5px; line-height:1.65; color:#4a565c; margin:0; padding-left:18px;"><li>Hilly terrain raises energy use 40–60% vs. plains</li><li>Hill operators need different charging strategies</li><li>Institutional capacity is a critical determinant</li><li>TCO parity with diesel varies sharply by geography</li></ul>
         </div>
       </div>
       <div style="display:flex; flex-wrap:wrap; gap:7px; margin-top:24px;">
-        <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #ded8c6; padding:4px 9px; border-radius:2px;">Electric Mobility</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #ded8c6; padding:4px 9px; border-radius:2px;">Techno-Economic Analysis</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #ded8c6; padding:4px 9px; border-radius:2px;">TCO Modelling</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #ded8c6; padding:4px 9px; border-radius:2px;">Urban Transport</span>
+        <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #C9C3B0; padding:4px 9px; border-radius:2px;">Electric Mobility</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #C9C3B0; padding:4px 9px; border-radius:2px;">Techno-Economic Analysis</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #C9C3B0; padding:4px 9px; border-radius:2px;">TCO Modelling</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #C9C3B0; padding:4px 9px; border-radius:2px;">Urban Transport</span>
       </div>
     </div>
   </section>
 
   <!-- WORKING PAPERS -->
-  <section style="background:#F4F1E9; border-bottom:1px solid #DED8C6;">
+  <section style="background:#F3F0E6; border-bottom:1px solid #1A1C1A;">
     <div style="max-width:980px; margin:0 auto; padding:56px 48px;">
       <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#9a9382; margin-bottom:22px;">Working Paper</div>
       <div style="display:flex; gap:14px; align-items:baseline; flex-wrap:wrap; margin-bottom:8px;">
-        <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#B5701B; border:1px solid #e2cba6; background:#f6efe2; padding:3px 9px; border-radius:2px;">In Progress · 2026</span>
+        <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#92400E; border:1px solid #e2cba6; background:#f6efe2; padding:3px 9px; border-radius:2px;">In Progress · 2026</span>
         <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a;">Net Zero India Project, IIT Delhi</span>
       </div>
-      <h2 style="font-family:'Newsreader',serif; font-weight:500; font-size:30px; line-height:1.2; margin:0 0 18px;">Agricultural Irrigation Energy Demand Modelling in India</h2>
+      <h2 style="font-family:'Barlow Condensed',sans-serif; font-weight:500; font-size:30px; line-height:1.2; margin:0 0 18px;">Agricultural Irrigation Energy Demand Modelling in India</h2>
       <p style="font-size:16px; line-height:1.75; color:#4a565c; margin:0 0 16px;">A comprehensive model of energy demand from agricultural irrigation across Indian states — examining the water–energy nexus, the effect of rural electrification on groundwater extraction, and pathways for sustainable irrigation energy under India&rsquo;s net-zero commitments. Agriculture is roughly 20% of national electricity consumption, with irrigation the dominant end-use.</p>
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:28px 44px; margin:24px 0 0;">
         <div>
-          <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:#B5701B; margin-bottom:10px;">Methodology</div>
+          <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:#92400E; margin-bottom:10px;">Methodology</div>
           <ul style="font-size:14.5px; line-height:1.65; color:#4a565c; margin:0; padding-left:18px;"><li>Statistical modelling on state-level panel data</li><li>Scenario analysis for policy interventions</li><li>Geospatial analysis of irrigation intensity</li><li>Interviews with state electricity boards</li></ul>
         </div>
         <div>
-          <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:#B5701B; margin-bottom:10px;">Current progress</div>
+          <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:#92400E; margin-bottom:10px;">Current progress</div>
           <ul style="font-size:14.5px; line-height:1.65; color:#4a565c; margin:0; padding-left:18px;"><li>Data compiled from 15+ Indian states</li><li>Strong subsidy–extraction correlation found</li><li>Scenario framework for solarization &amp; pricing</li></ul>
         </div>
       </div>
       <div style="display:flex; flex-wrap:wrap; gap:7px; margin-top:24px;">
-        <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #ded8c6; padding:4px 9px; border-radius:2px;">Water–Energy Nexus</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #ded8c6; padding:4px 9px; border-radius:2px;">Irrigation</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #ded8c6; padding:4px 9px; border-radius:2px;">Energy Modelling</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #ded8c6; padding:4px 9px; border-radius:2px;">Net Zero</span>
+        <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #C9C3B0; padding:4px 9px; border-radius:2px;">Water–Energy Nexus</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #C9C3B0; padding:4px 9px; border-radius:2px;">Irrigation</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #C9C3B0; padding:4px 9px; border-radius:2px;">Energy Modelling</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #C9C3B0; padding:4px 9px; border-radius:2px;">Net Zero</span>
       </div>
     </div>
   </section>
 
   <!-- IN PREP + REPORTS -->
-  <section style="background:#FBFAF5;">
+  <section style="background:#FAF8F1;">
     <div style="max-width:980px; margin:0 auto; padding:56px 48px; display:grid; grid-template-columns:1fr 1fr; gap:48px;">
       <div>
         <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#9a9382; margin-bottom:18px;">In Preparation</div>
-        <div style="border-top:1px solid #E4DECE; padding-top:18px;">
+        <div style="border-top:1px solid #C9C3B0; padding-top:18px;">
           <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; margin-bottom:8px;">Journal article · expected 2026</div>
-          <h3 style="font-family:'Newsreader',serif; font-weight:500; font-size:21px; margin:0 0 8px; color:#6b7177;">[ Publication title — to be added ]</h3>
+          <h3 style="font-family:'Barlow Condensed',sans-serif; font-weight:500; font-size:21px; margin:0 0 8px; color:#6b7177;">[ Publication title — to be added ]</h3>
           <p style="font-size:14px; color:#6b7177; line-height:1.6; margin:0;">A paper in preparation for journal submission. Update this entry when the title and venue are confirmed.</p>
         </div>
       </div>
       <div>
         <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#9a9382; margin-bottom:18px;">Research Reports</div>
-        <div style="border-top:1px solid #E4DECE; padding-top:18px;">
+        <div style="border-top:1px solid #C9C3B0; padding-top:18px;">
           <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; margin-bottom:8px;">Net Zero India Project · 2026 · ongoing</div>
-          <h3 style="font-family:'Newsreader',serif; font-weight:500; font-size:21px; margin:0 0 8px;">Agricultural Energy Sector Analysis</h3>
+          <h3 style="font-family:'Barlow Condensed',sans-serif; font-weight:500; font-size:21px; margin:0 0 8px;">Agricultural Energy Sector Analysis</h3>
           <p style="font-size:14px; color:#4a565c; line-height:1.6; margin:0;">Contributing author on the agricultural energy chapter of the Net Zero India pathway report — aligning India&rsquo;s agricultural energy demand with net-zero commitments while protecting food security and farmer livelihoods.</p>
         </div>
       </div>
@@ -141,11 +187,11 @@ img, svg { max-width:100%; }
   </section>
 
   <!-- FOOTER -->
-  <footer style="background:#152128; color:#A9BCC1;">
+  <footer style="background:#181D1A; color:#A9BCC1;">
     <div style="max-width:1180px; margin:0 auto; padding:56px 48px;">
       <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:32px;">
         <div>
-          <div style="font-family:'Newsreader',serif; font-size:28px; color:#F4F1E9; margin-bottom:10px;">Let&rsquo;s talk.</div>
+          <div style="font-family:'Barlow Condensed',sans-serif; font-size:28px; color:#F3F0E6; margin-bottom:10px;">Let&rsquo;s talk.</div>
           <div style="font-size:15px; line-height:1.6; max-width:42ch;">Open to collaborations with researchers, policymakers, and institutions working on energy, climate, infrastructure, and development.</div>
         </div>
         <div style="display:flex; flex-direction:column; gap:10px; font-family:'IBM Plex Mono',monospace; font-size:13px;">

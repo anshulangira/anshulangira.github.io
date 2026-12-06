@@ -23,7 +23,7 @@ feed:
 
 defaults:
   - scope: { path: "", type: posts }
-    values: { layout: post }
+    values: { layout: post, nav: writing }
 
 exclude:
   - README.md

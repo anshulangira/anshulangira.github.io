@@ -15,12 +15,12 @@
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>* { box-sizing:border-box; } body { margin:0; } input:focus, textarea:focus { outline:none; border-color:#B5701B !important; }</style>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Work+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+<style>* { box-sizing:border-box; } body { margin:0; } input:focus, textarea:focus { outline:none; border-color:#92400E !important; }</style>
 <style>
 html { scroll-behavior:smooth; }
 img, svg { max-width:100%; }
-.navlinks a:hover { color:#B5701B !important; }
+.navlinks a:hover { color:#92400E !important; }
 @media (max-width: 860px) {
   [style*="grid-template-columns"] { grid-template-columns: 1fr !important; gap: 28px !important; }
   [style*="padding:18px 48px"] { padding:14px 20px !important; flex-wrap:wrap; gap:10px; }
@@ -29,105 +29,151 @@ img, svg { max-width:100%; }
   h1 { font-size:44px !important; }
   [style*="position:sticky; top:96px"] { position:static !important; }
 }
-.hbtn:hover{background:#2E5D45 !important}</style>
+
+:root{--ink:#1A1C1A;--paper:#F3F0E6;--paper-2:#FAF8F1;--moss:#2F3E32;--slate:#4A584E;--amber:#D97706;--amber-text:#92400E;--rule:#C9C3B0;--night:#181D1A;
+--f-display:'Barlow Condensed',sans-serif;--f-mono:'IBM Plex Mono',monospace;--f-body:'Work Sans',sans-serif}
+body{background:var(--paper)}
+h1,h2,h3{text-transform:uppercase;letter-spacing:.01em;font-weight:600 !important}
+h1{line-height:.95 !important}
+::selection{background:var(--amber);color:var(--ink)}
+.navlinks a{font-family:var(--f-mono);font-size:12px !important;text-transform:uppercase;letter-spacing:.08em}
+.survey-grid{position:absolute;inset:0;pointer-events:none;
+ background-image:linear-gradient(rgba(26,28,26,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(26,28,26,.07) 1px,transparent 1px),
+ linear-gradient(rgba(26,28,26,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(26,28,26,.035) 1px,transparent 1px);
+ background-size:120px 120px,120px 120px,24px 24px,24px 24px;background-position:-1px -1px}
+.survey-tag{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);display:inline-flex;align-items:center;gap:10px;border:1px solid var(--ink);padding:6px 10px;margin-bottom:22px;background:var(--paper)}
+.survey-tag i{display:inline-block;width:7px;height:7px;background:var(--amber)}
+.casefiles{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink);border-left:1px solid var(--ink)}
+.casefile{border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);background:var(--paper-2);display:flex;flex-direction:column}
+.casefile .cf-head{display:flex;justify-content:space-between;gap:10px;font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:9px 18px;border-bottom:1px solid var(--ink);color:var(--ink)}
+.casefile .cf-head .st{display:inline-flex;align-items:center;gap:7px}
+.casefile .cf-head .st i{width:7px;height:7px;background:var(--amber);display:inline-block}
+.casefile .cf-head .st.done i{background:var(--slate)}
+.casefile h3{font-family:var(--f-display);font-size:25px;line-height:1.08;margin:0;padding:16px 18px 14px;color:var(--ink)}
+.casefile table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.55}
+.casefile th{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#56605A;text-align:left;vertical-align:top;width:104px;padding:10px 12px 10px 18px;border-top:1px solid #C9C3B0}
+.casefile td{padding:10px 18px 10px 0;border-top:1px solid #C9C3B0;color:#3A403C;vertical-align:top}
+.casefile td.q{font-style:italic;color:var(--moss)}
+.casefile td ul{margin:0;padding-left:16px}
+.casefile td li{margin:2px 0}
+.casefile .tags{display:flex;flex-wrap:wrap;gap:6px}
+.casefile .tags span{font-family:var(--f-mono);font-size:11px;border:1px solid var(--ink);padding:2px 7px;color:var(--ink)}
+.fbtn{border-radius:0 !important;text-transform:uppercase}
+@media (max-width:860px){
+ .casefiles{grid-template-columns:1fr}
+ .hero-ridge{height:130px !important}
+ .hero-copy{padding-bottom:170px !important;padding-top:48px !important}
+ .survey-coord,.survey-marks,.trig-lbl{display:none}
+ .casefile th{width:84px}
+}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important}}
+@media print{
+ *{color:#000 !important;background:transparent !important;box-shadow:none !important}
+ [aria-hidden="true"],.survey-grid,.navlinks,footer,.tk-tip{display:none !important}
+ [style*="position:sticky"]{position:static !important}
+ a{text-decoration:underline}
+ section{break-inside:avoid-page}
+}
+.hbtn:hover{background:#2F3E32 !important}</style>
 </head>
 <body>
-<div style="background:#F4F1E9; color:#1B2A30; font-family:'IBM Plex Sans',system-ui,sans-serif; min-height:100vh;">
+<div style="background:#F3F0E6; color:#1A1C1A; font-family:'Work Sans',system-ui,sans-serif; min-height:100vh;">
 
   <!-- NAV -->
-  <div style="position:sticky; top:0; z-index:50; background:rgba(244,241,233,0.88); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-bottom:1px solid #DED8C6;">
+  <div style="position:sticky; top:0; z-index:50; background:rgba(243,240,230,0.96); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-bottom:1px solid #1A1C1A;">
     <div style="max-width:1180px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:18px 48px;">
-      <a href="/" style="font-family:'IBM Plex Mono',monospace; font-size:14px; letter-spacing:0.06em; color:#1B2A30; font-weight:500; text-decoration:none;">&#9710; ANSHUL ANGIRA</a>
+      <a href="/" style="font-family:'IBM Plex Mono',monospace; font-size:14px; letter-spacing:0.06em; color:#1A1C1A; font-weight:500; text-decoration:none;">&#9710; ANSHUL ANGIRA</a>
       <div class="navlinks" style="display:flex; gap:26px; font-size:14px;">
         <a href="/" style="color:#56636a; text-decoration:none;">Home</a>
         <a href="/about.html" style="color:#56636a; text-decoration:none;">About</a>
         <a href="/research.html" style="color:#56636a; text-decoration:none;">Research</a>
         <a href="/projects.html" style="color:#56636a; text-decoration:none;">Projects</a>
         <a href="/experience.html" style="color:#56636a; text-decoration:none;">Experience</a>
+        <a href="/tracker/" style="color:#56636a; text-decoration:none;">Tracker</a>
         <a href="/blog/" style="color:#56636a; text-decoration:none;">Writing</a>
-        <a href="/contact.html" style="color:#B5701B; text-decoration:none;">Contact</a>
+        <a href="/contact.html" style="color:#92400E; text-decoration:none;">Contact</a>
       </div>
     </div>
   </div>
 
   <!-- PAGE HEADER -->
-  <section style="position:relative; overflow:hidden; border-bottom:1px solid #DED8C6;">
+  <section style="position:relative; overflow:hidden; border-bottom:1px solid #1A1C1A;">
     <div aria-hidden="true" style="position:absolute; inset:0; z-index:0; pointer-events:none;">
-      <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(181,112,27,0.06) 0%, rgba(181,112,27,0) 50%);"></div>
+      <div class="survey-grid"></div>
       <svg viewBox="0 0 1180 200" preserveAspectRatio="none" style="position:absolute; left:0; right:0; bottom:0; width:100%; height:70%;">
-        <path d="M0,200 L0,150 L240,96 L440,150 L640,86 L860,150 L1180,110 L1180,200 Z" fill="#2C3E50" fill-opacity="0.05"/>
-        <path d="M0,200 L0,176 L320,150 L600,182 L880,150 L1180,172 L1180,200 Z" fill="#2E5D45" fill-opacity="0.06"/>
+        <path d="M0,200 L0,150 L240,96 L440,150 L640,86 L860,150 L1180,110 L1180,200 Z" fill="#4A584E" fill-opacity="0.16"/>
+        <path d="M0,200 L0,176 L320,150 L600,182 L880,150 L1180,172 L1180,200 Z" fill="#2F3E32" fill-opacity="0.24"/>
       </svg>
     </div>
     <div style="position:relative; z-index:1; max-width:1180px; margin:0 auto; padding:60px 48px 52px;">
-      <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.13em; text-transform:uppercase; color:#B5701B; margin-bottom:16px;">Contact</div>
-      <h1 style="font-family:'Newsreader',serif; font-weight:500; font-size:48px; line-height:1.08; letter-spacing:-0.015em; margin:0 0 14px;">Get in touch</h1>
+      <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.13em; text-transform:uppercase; color:#92400E; margin-bottom:16px;">Contact</div>
+      <h1 style="font-family:'Barlow Condensed',sans-serif; font-weight:500; font-size:48px; line-height:1.08; letter-spacing:-0.015em; margin:0 0 14px;">Get in touch</h1>
       <p style="font-size:16.5px; color:#4a565c; max-width:60ch; line-height:1.6; margin:0;">Open to research collaborations, policy discussions, and professional opportunities at the intersection of energy, climate, and development.</p>
     </div>
   </section>
 
   <!-- CONTACT GRID -->
-  <section style="background:#FBFAF5;">
+  <section style="background:#FAF8F1;">
     <div style="max-width:1180px; margin:0 auto; padding:60px 48px; display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start;">
 
       <!-- left: links -->
       <div>
-        <h2 style="font-family:'Newsreader',serif; font-weight:500; font-size:28px; margin:0 0 12px;">Let&rsquo;s connect</h2>
+        <h2 style="font-family:'Barlow Condensed',sans-serif; font-weight:500; font-size:28px; margin:0 0 12px;">Let&rsquo;s connect</h2>
         <p style="font-size:15.5px; line-height:1.7; color:#4a565c; margin:0 0 28px; max-width:46ch;">Whether you&rsquo;re a fellow researcher, a policymaker, or a student — I&rsquo;d be glad to hear from you. The fastest way to reach me is email.</p>
 
-        <a href="mailto:anshulangira2@gmail.com" style="display:flex; align-items:center; gap:16px; padding:16px 0; border-top:1px solid #E4DECE; text-decoration:none; color:inherit;">
-          <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#B5701B; width:78px;">EMAIL</span>
-          <span style="font-size:15px; color:#1B2A30;">anshulangira2@gmail.com</span>
+        <a href="mailto:anshulangira2@gmail.com" style="display:flex; align-items:center; gap:16px; padding:16px 0; border-top:1px solid #C9C3B0; text-decoration:none; color:inherit;">
+          <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#92400E; width:78px;">EMAIL</span>
+          <span style="font-size:15px; color:#1A1C1A;">anshulangira2@gmail.com</span>
         </a>
-        <a href="https://www.linkedin.com/in/anshulangira/" target="_blank" rel="noopener" style="display:flex; align-items:center; gap:16px; padding:16px 0; border-top:1px solid #E4DECE; text-decoration:none; color:inherit;">
-          <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#B5701B; width:78px;">LINKEDIN</span>
-          <span style="font-size:15px; color:#1B2A30;">linkedin.com/in/anshulangira</span>
+        <a href="https://www.linkedin.com/in/anshulangira/" target="_blank" rel="noopener" style="display:flex; align-items:center; gap:16px; padding:16px 0; border-top:1px solid #C9C3B0; text-decoration:none; color:inherit;">
+          <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#92400E; width:78px;">LINKEDIN</span>
+          <span style="font-size:15px; color:#1A1C1A;">linkedin.com/in/anshulangira</span>
         </a>
-        <a href="https://github.com/anshulangira" target="_blank" rel="noopener" style="display:flex; align-items:center; gap:16px; padding:16px 0; border-top:1px solid #E4DECE; text-decoration:none; color:inherit;">
-          <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#B5701B; width:78px;">GITHUB</span>
-          <span style="font-size:15px; color:#1B2A30;">github.com/anshulangira</span>
+        <a href="https://github.com/anshulangira" target="_blank" rel="noopener" style="display:flex; align-items:center; gap:16px; padding:16px 0; border-top:1px solid #C9C3B0; text-decoration:none; color:inherit;">
+          <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#92400E; width:78px;">GITHUB</span>
+          <span style="font-size:15px; color:#1A1C1A;">github.com/anshulangira</span>
         </a>
-        <a href="https://orcid.org/0009-0003-6157-8017" target="_blank" rel="noopener" style="display:flex; align-items:center; gap:16px; padding:16px 0; border-top:1px solid #E4DECE; border-bottom:1px solid #E4DECE; text-decoration:none; color:inherit;">
-          <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#B5701B; width:78px;">ORCID</span>
-          <span style="font-size:15px; color:#1B2A30;">orcid.org/0009-0003-6157-8017</span>
+        <a href="https://orcid.org/0009-0003-6157-8017" target="_blank" rel="noopener" style="display:flex; align-items:center; gap:16px; padding:16px 0; border-top:1px solid #C9C3B0; border-bottom:1px solid #C9C3B0; text-decoration:none; color:inherit;">
+          <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#92400E; width:78px;">ORCID</span>
+          <span style="font-size:15px; color:#1A1C1A;">orcid.org/0009-0003-6157-8017</span>
         </a>
 
-        <div style="margin-top:26px; background:#F1ECDF; border-left:3px solid #2E5D45; padding:18px 22px;">
-          <div style="font-size:14px; color:#4a565c; line-height:1.7;"><strong style="color:#1B2A30;">Location</strong> &mdash; New Delhi, India<br><strong style="color:#1B2A30;">Response time</strong> &mdash; usually within 2–3 days</div>
+        <div style="margin-top:26px; background:#EAE5D6; border-left:3px solid #2F3E32; padding:18px 22px;">
+          <div style="font-size:14px; color:#4a565c; line-height:1.7;"><strong style="color:#1A1C1A;">Location</strong> &mdash; New Delhi, India<br><strong style="color:#1A1C1A;">Response time</strong> &mdash; usually within 2–3 days</div>
         </div>
       </div>
 
       <!-- right: email card -->
-      <div style="background:#F4F1E9; border:1px solid #E4DECE; border-radius:4px; padding:30px;">
-        <h3 style="font-family:'Newsreader',serif; font-weight:500; font-size:22px; margin:0 0 10px;">Write to me</h3>
+      <div style="background:#F3F0E6; border:1px solid #C9C3B0; border-radius:2px; padding:30px;">
+        <h3 style="font-family:'Barlow Condensed',sans-serif; font-weight:500; font-size:22px; margin:0 0 10px;">Write to me</h3>
         <p style="font-size:15px; color:#4a565c; line-height:1.7; margin:0 0 22px;">Email works best — a line on who you are and what you&rsquo;re working on helps me reply usefully.</p>
-        <a href="mailto:anshulangira2@gmail.com" class="hbtn" style="display:inline-block; background:#1B2A30; color:#F4F1E9; text-decoration:none; padding:13px 24px; font-size:14px; letter-spacing:0.02em; border-radius:2px;">anshulangira2@gmail.com</a>
+        <a href="mailto:anshulangira2@gmail.com" class="hbtn" style="display:inline-block; background:#1A1C1A; color:#F3F0E6; text-decoration:none; padding:13px 24px; font-size:14px; letter-spacing:0.02em; border-radius:2px;">anshulangira2@gmail.com</a>
       </div>
 
     </div>
   </section>
 
   <!-- COLLABORATION INTERESTS -->
-  <section style="background:#F4F1E9; border-top:1px solid #DED8C6;">
+  <section style="background:#F3F0E6; border-top:1px solid #1A1C1A;">
     <div style="max-width:1180px; margin:0 auto; padding:52px 48px;">
       <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#9a9382; margin-bottom:22px;">Collaboration interests</div>
       <div style="display:flex; flex-wrap:wrap; gap:10px;">
-        <span style="font-family:'Newsreader',serif; font-size:18px; color:#1B2A30; background:#FBFAF5; border:1px solid #E4DECE; padding:8px 16px; border-radius:2px;">Energy transitions in developing contexts</span>
-        <span style="font-family:'Newsreader',serif; font-size:18px; color:#1B2A30; background:#FBFAF5; border:1px solid #E4DECE; padding:8px 16px; border-radius:2px;">Climate policy &amp; pathway modelling</span>
-        <span style="font-family:'Newsreader',serif; font-size:18px; color:#1B2A30; background:#FBFAF5; border:1px solid #E4DECE; padding:8px 16px; border-radius:2px;">Transport decarbonization</span>
-        <span style="font-family:'Newsreader',serif; font-size:18px; color:#1B2A30; background:#FBFAF5; border:1px solid #E4DECE; padding:8px 16px; border-radius:2px;">Infrastructure economics &amp; appraisal</span>
-        <span style="font-family:'Newsreader',serif; font-size:18px; color:#1B2A30; background:#FBFAF5; border:1px solid #E4DECE; padding:8px 16px; border-radius:2px;">Water–energy nexus</span>
-        <span style="font-family:'Newsreader',serif; font-size:18px; color:#1B2A30; background:#FBFAF5; border:1px solid #E4DECE; padding:8px 16px; border-radius:2px;">Policy evaluation with quantitative methods</span>
+        <span style="font-family:'Barlow Condensed',sans-serif; font-size:18px; color:#1A1C1A; background:#FAF8F1; border:1px solid #C9C3B0; padding:8px 16px; border-radius:2px;">Energy transitions in developing contexts</span>
+        <span style="font-family:'Barlow Condensed',sans-serif; font-size:18px; color:#1A1C1A; background:#FAF8F1; border:1px solid #C9C3B0; padding:8px 16px; border-radius:2px;">Climate policy &amp; pathway modelling</span>
+        <span style="font-family:'Barlow Condensed',sans-serif; font-size:18px; color:#1A1C1A; background:#FAF8F1; border:1px solid #C9C3B0; padding:8px 16px; border-radius:2px;">Transport decarbonization</span>
+        <span style="font-family:'Barlow Condensed',sans-serif; font-size:18px; color:#1A1C1A; background:#FAF8F1; border:1px solid #C9C3B0; padding:8px 16px; border-radius:2px;">Infrastructure economics &amp; appraisal</span>
+        <span style="font-family:'Barlow Condensed',sans-serif; font-size:18px; color:#1A1C1A; background:#FAF8F1; border:1px solid #C9C3B0; padding:8px 16px; border-radius:2px;">Water–energy nexus</span>
+        <span style="font-family:'Barlow Condensed',sans-serif; font-size:18px; color:#1A1C1A; background:#FAF8F1; border:1px solid #C9C3B0; padding:8px 16px; border-radius:2px;">Policy evaluation with quantitative methods</span>
       </div>
     </div>
   </section>
 
   <!-- FOOTER -->
-  <footer style="background:#152128; color:#A9BCC1;">
+  <footer style="background:#181D1A; color:#A9BCC1;">
     <div style="max-width:1180px; margin:0 auto; padding:56px 48px;">
       <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:32px;">
         <div>
-          <div style="font-family:'Newsreader',serif; font-size:28px; color:#F4F1E9; margin-bottom:10px;">Let&rsquo;s talk.</div>
+          <div style="font-family:'Barlow Condensed',sans-serif; font-size:28px; color:#F3F0E6; margin-bottom:10px;">Let&rsquo;s talk.</div>
           <div style="font-size:15px; line-height:1.6; max-width:42ch;">Open to collaborations with researchers, policymakers, and institutions working on energy, climate, infrastructure, and development.</div>
         </div>
         <div style="display:flex; flex-direction:column; gap:10px; font-family:'IBM Plex Mono',monospace; font-size:13px;">

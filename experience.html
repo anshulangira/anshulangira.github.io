@@ -15,12 +15,12 @@
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Work+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
 <style>* { box-sizing:border-box; } body { margin:0; }</style>
 <style>
 html { scroll-behavior:smooth; }
 img, svg { max-width:100%; }
-.navlinks a:hover { color:#B5701B !important; }
+.navlinks a:hover { color:#92400E !important; }
 @media (max-width: 860px) {
   [style*="grid-template-columns"] { grid-template-columns: 1fr !important; gap: 28px !important; }
   [style*="padding:18px 48px"] { padding:14px 20px !important; flex-wrap:wrap; gap:10px; }
@@ -29,21 +29,67 @@ img, svg { max-width:100%; }
   h1 { font-size:44px !important; }
   [style*="position:sticky; top:96px"] { position:static !important; }
 }
-.hbtn:hover{background:#2E5D45 !important}</style>
+
+:root{--ink:#1A1C1A;--paper:#F3F0E6;--paper-2:#FAF8F1;--moss:#2F3E32;--slate:#4A584E;--amber:#D97706;--amber-text:#92400E;--rule:#C9C3B0;--night:#181D1A;
+--f-display:'Barlow Condensed',sans-serif;--f-mono:'IBM Plex Mono',monospace;--f-body:'Work Sans',sans-serif}
+body{background:var(--paper)}
+h1,h2,h3{text-transform:uppercase;letter-spacing:.01em;font-weight:600 !important}
+h1{line-height:.95 !important}
+::selection{background:var(--amber);color:var(--ink)}
+.navlinks a{font-family:var(--f-mono);font-size:12px !important;text-transform:uppercase;letter-spacing:.08em}
+.survey-grid{position:absolute;inset:0;pointer-events:none;
+ background-image:linear-gradient(rgba(26,28,26,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(26,28,26,.07) 1px,transparent 1px),
+ linear-gradient(rgba(26,28,26,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(26,28,26,.035) 1px,transparent 1px);
+ background-size:120px 120px,120px 120px,24px 24px,24px 24px;background-position:-1px -1px}
+.survey-tag{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);display:inline-flex;align-items:center;gap:10px;border:1px solid var(--ink);padding:6px 10px;margin-bottom:22px;background:var(--paper)}
+.survey-tag i{display:inline-block;width:7px;height:7px;background:var(--amber)}
+.casefiles{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink);border-left:1px solid var(--ink)}
+.casefile{border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);background:var(--paper-2);display:flex;flex-direction:column}
+.casefile .cf-head{display:flex;justify-content:space-between;gap:10px;font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:9px 18px;border-bottom:1px solid var(--ink);color:var(--ink)}
+.casefile .cf-head .st{display:inline-flex;align-items:center;gap:7px}
+.casefile .cf-head .st i{width:7px;height:7px;background:var(--amber);display:inline-block}
+.casefile .cf-head .st.done i{background:var(--slate)}
+.casefile h3{font-family:var(--f-display);font-size:25px;line-height:1.08;margin:0;padding:16px 18px 14px;color:var(--ink)}
+.casefile table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.55}
+.casefile th{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#56605A;text-align:left;vertical-align:top;width:104px;padding:10px 12px 10px 18px;border-top:1px solid #C9C3B0}
+.casefile td{padding:10px 18px 10px 0;border-top:1px solid #C9C3B0;color:#3A403C;vertical-align:top}
+.casefile td.q{font-style:italic;color:var(--moss)}
+.casefile td ul{margin:0;padding-left:16px}
+.casefile td li{margin:2px 0}
+.casefile .tags{display:flex;flex-wrap:wrap;gap:6px}
+.casefile .tags span{font-family:var(--f-mono);font-size:11px;border:1px solid var(--ink);padding:2px 7px;color:var(--ink)}
+.fbtn{border-radius:0 !important;text-transform:uppercase}
+@media (max-width:860px){
+ .casefiles{grid-template-columns:1fr}
+ .hero-ridge{height:130px !important}
+ .hero-copy{padding-bottom:170px !important;padding-top:48px !important}
+ .survey-coord,.survey-marks,.trig-lbl{display:none}
+ .casefile th{width:84px}
+}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important}}
+@media print{
+ *{color:#000 !important;background:transparent !important;box-shadow:none !important}
+ [aria-hidden="true"],.survey-grid,.navlinks,footer,.tk-tip{display:none !important}
+ [style*="position:sticky"]{position:static !important}
+ a{text-decoration:underline}
+ section{break-inside:avoid-page}
+}
+.hbtn:hover{background:#2F3E32 !important}</style>
 </head>
 <body>
-<div style="background:#F4F1E9; color:#1B2A30; font-family:'IBM Plex Sans',system-ui,sans-serif; min-height:100vh;">
+<div style="background:#F3F0E6; color:#1A1C1A; font-family:'Work Sans',system-ui,sans-serif; min-height:100vh;">
 
   <!-- NAV -->
-  <div style="position:sticky; top:0; z-index:50; background:rgba(244,241,233,0.88); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-bottom:1px solid #DED8C6;">
+  <div style="position:sticky; top:0; z-index:50; background:rgba(243,240,230,0.96); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-bottom:1px solid #1A1C1A;">
     <div style="max-width:1180px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:18px 48px;">
-      <a href="/" style="font-family:'IBM Plex Mono',monospace; font-size:14px; letter-spacing:0.06em; color:#1B2A30; font-weight:500; text-decoration:none;">&#9710; ANSHUL ANGIRA</a>
+      <a href="/" style="font-family:'IBM Plex Mono',monospace; font-size:14px; letter-spacing:0.06em; color:#1A1C1A; font-weight:500; text-decoration:none;">&#9710; ANSHUL ANGIRA</a>
       <div class="navlinks" style="display:flex; gap:26px; font-size:14px;">
         <a href="/" style="color:#56636a; text-decoration:none;">Home</a>
         <a href="/about.html" style="color:#56636a; text-decoration:none;">About</a>
         <a href="/research.html" style="color:#56636a; text-decoration:none;">Research</a>
         <a href="/projects.html" style="color:#56636a; text-decoration:none;">Projects</a>
-        <a href="/experience.html" style="color:#B5701B; text-decoration:none;">Experience</a>
+        <a href="/experience.html" style="color:#92400E; text-decoration:none;">Experience</a>
+        <a href="/tracker/" style="color:#56636a; text-decoration:none;">Tracker</a>
         <a href="/blog/" style="color:#56636a; text-decoration:none;">Writing</a>
         <a href="/contact.html" style="color:#56636a; text-decoration:none;">Contact</a>
       </div>
@@ -51,33 +97,33 @@ img, svg { max-width:100%; }
   </div>
 
   <!-- PAGE HEADER -->
-  <section style="position:relative; overflow:hidden; border-bottom:1px solid #DED8C6;">
+  <section style="position:relative; overflow:hidden; border-bottom:1px solid #1A1C1A;">
     <div aria-hidden="true" style="position:absolute; inset:0; z-index:0; pointer-events:none;">
-      <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(181,112,27,0.06) 0%, rgba(181,112,27,0) 50%);"></div>
+      <div class="survey-grid"></div>
       <svg viewBox="0 0 1180 200" preserveAspectRatio="none" style="position:absolute; left:0; right:0; bottom:0; width:100%; height:70%;">
-        <path d="M0,200 L0,150 L240,96 L440,150 L640,86 L860,150 L1180,110 L1180,200 Z" fill="#2C3E50" fill-opacity="0.05"/>
-        <path d="M0,200 L0,176 L320,150 L600,182 L880,150 L1180,172 L1180,200 Z" fill="#2E5D45" fill-opacity="0.06"/>
+        <path d="M0,200 L0,150 L240,96 L440,150 L640,86 L860,150 L1180,110 L1180,200 Z" fill="#4A584E" fill-opacity="0.16"/>
+        <path d="M0,200 L0,176 L320,150 L600,182 L880,150 L1180,172 L1180,200 Z" fill="#2F3E32" fill-opacity="0.24"/>
       </svg>
     </div>
     <div style="position:relative; z-index:1; max-width:1180px; margin:0 auto; padding:60px 48px 52px;">
-      <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.13em; text-transform:uppercase; color:#B5701B; margin-bottom:16px;">Experience &amp; Education</div>
-      <h1 style="font-family:'Newsreader',serif; font-weight:500; font-size:48px; line-height:1.08; letter-spacing:-0.015em; margin:0;">A path through systems and policy</h1>
+      <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.13em; text-transform:uppercase; color:#92400E; margin-bottom:16px;">Experience &amp; Education</div>
+      <h1 style="font-family:'Barlow Condensed',sans-serif; font-weight:500; font-size:48px; line-height:1.08; letter-spacing:-0.015em; margin:0;">A path through systems and policy</h1>
     </div>
   </section>
 
   <!-- TIMELINES -->
-  <section style="background:#FBFAF5;">
+  <section style="background:#FAF8F1;">
     <div style="max-width:980px; margin:0 auto; padding:60px 48px; display:grid; grid-template-columns:1fr 1fr; gap:56px;">
 
       <!-- EXPERIENCE -->
       <div>
         <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#9a9382; margin-bottom:26px;">Experience</div>
-        <div style="position:relative; padding-left:28px; border-left:1px solid #DED8C6;">
+        <div style="position:relative; padding-left:28px; border-left:1px solid #1A1C1A;">
           <div style="position:relative; padding-bottom:8px;">
-            <div style="position:absolute; left:-34px; top:4px; width:11px; height:11px; border-radius:50%; background:#B5701B; border:2px solid #FBFAF5;"></div>
-            <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; color:#B5701B; margin-bottom:6px;">2026 — present</div>
-            <h3 style="font-family:'Newsreader',serif; font-weight:500; font-size:23px; margin:0 0 3px;">Senior Project Scientist</h3>
-            <div style="font-size:14.5px; color:#2E5D45; margin-bottom:12px;">Net Zero India Project · IIT Delhi · New Delhi</div>
+            <div style="position:absolute; left:-34px; top:4px; width:11px; height:11px; border-radius:50%; background:#92400E; border:2px solid #FAF8F1;"></div>
+            <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; color:#92400E; margin-bottom:6px;">2026 — present</div>
+            <h3 style="font-family:'Barlow Condensed',sans-serif; font-weight:500; font-size:23px; margin:0 0 3px;">Senior Project Scientist</h3>
+            <div style="font-size:14.5px; color:#2F3E32; margin-bottom:12px;">Net Zero India Project · IIT Delhi · New Delhi</div>
             <p style="font-size:14.5px; line-height:1.65; color:#4a565c; margin:0 0 12px;">Working on the Net Zero India project — IIT Delhi with Prayas Energy Group and Princeton University — to develop development-compatible pathways to net-zero by 2070.</p>
             <ul style="font-size:14px; line-height:1.6; color:#4a565c; margin:0 0 14px; padding-left:18px;">
               <li>Lead the agricultural irrigation energy-demand modelling workstream</li>
@@ -85,10 +131,10 @@ img, svg { max-width:100%; }
               <li>Policy recommendations for energy-transition stakeholders</li>
               <li>Collaboration with international research partners</li>
             </ul>
-            <div style="display:flex; flex-wrap:wrap; gap:6px;"><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #ded8c6; padding:3px 8px; border-radius:2px;">R</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #ded8c6; padding:3px 8px; border-radius:2px;">NetLogo</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #ded8c6; padding:3px 8px; border-radius:2px;">Scenario Analysis</span></div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px;"><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #C9C3B0; padding:3px 8px; border-radius:2px;">R</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #C9C3B0; padding:3px 8px; border-radius:2px;">NetLogo</span><span style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#56636a; border:1px solid #C9C3B0; padding:3px 8px; border-radius:2px;">Scenario Analysis</span></div>
           </div>
           <div style="position:relative; margin-top:26px;">
-            <div style="position:absolute; left:-34px; top:4px; width:11px; height:11px; border-radius:50%; background:#FBFAF5; border:2px dashed #cdc6b4;"></div>
+            <div style="position:absolute; left:-34px; top:4px; width:11px; height:11px; border-radius:50%; background:#FAF8F1; border:2px dashed #1A1C1A;"></div>
             <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; color:#9a9382; line-height:1.6;">Next role — duplicate this block to add a new entry as your career grows.</div>
           </div>
         </div>
@@ -97,20 +143,20 @@ img, svg { max-width:100%; }
       <!-- EDUCATION -->
       <div>
         <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#9a9382; margin-bottom:26px;">Education</div>
-        <div style="position:relative; padding-left:28px; border-left:1px solid #DED8C6;">
+        <div style="position:relative; padding-left:28px; border-left:1px solid #1A1C1A;">
           <div style="position:relative; padding-bottom:8px;">
-            <div style="position:absolute; left:-34px; top:4px; width:11px; height:11px; border-radius:50%; background:#2E5D45; border:2px solid #FBFAF5;"></div>
-            <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; color:#B5701B; margin-bottom:6px;">2024 — 2026</div>
-            <h3 style="font-family:'Newsreader',serif; font-weight:500; font-size:23px; margin:0 0 3px;">Master of Public Policy</h3>
-            <div style="font-size:14.5px; color:#2E5D45; margin-bottom:12px;">IIT Delhi · New Delhi</div>
+            <div style="position:absolute; left:-34px; top:4px; width:11px; height:11px; border-radius:50%; background:#2F3E32; border:2px solid #FAF8F1;"></div>
+            <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; color:#92400E; margin-bottom:6px;">2024 — 2026</div>
+            <h3 style="font-family:'Barlow Condensed',sans-serif; font-weight:500; font-size:23px; margin:0 0 3px;">Master of Public Policy</h3>
+            <div style="font-size:14.5px; color:#2F3E32; margin-bottom:12px;">IIT Delhi · New Delhi</div>
             <p style="font-size:14.5px; line-height:1.65; color:#4a565c; margin:0 0 10px;">Specialisation in Energy &amp; Environment Policy. Graduate Research Assistant on the Net Zero India Project.</p>
             <p style="font-size:13.5px; line-height:1.6; color:#6b7177; margin:0;">Coursework: Policy Analysis &amp; Design · Econometrics · Infrastructure Economics · Energy Policy &amp; Planning · Environmental Economics · Public Finance · Research Methods.</p>
           </div>
           <div style="position:relative; margin-top:26px;">
-            <div style="position:absolute; left:-34px; top:4px; width:11px; height:11px; border-radius:50%; background:#2E5D45; border:2px solid #FBFAF5;"></div>
-            <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; color:#B5701B; margin-bottom:6px;">2017 — 2021</div>
-            <h3 style="font-family:'Newsreader',serif; font-weight:500; font-size:23px; margin:0 0 3px;">B.Tech, Mechanical Engineering</h3>
-            <div style="font-size:14.5px; color:#2E5D45; margin-bottom:12px;">Jawaharlal Nehru Government Engineering College · Sundernagar, Himachal Pradesh</div>
+            <div style="position:absolute; left:-34px; top:4px; width:11px; height:11px; border-radius:50%; background:#2F3E32; border:2px solid #FAF8F1;"></div>
+            <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; color:#92400E; margin-bottom:6px;">2017 — 2021</div>
+            <h3 style="font-family:'Barlow Condensed',sans-serif; font-weight:500; font-size:23px; margin:0 0 3px;">B.Tech, Mechanical Engineering</h3>
+            <div style="font-size:14.5px; color:#2F3E32; margin-bottom:12px;">Jawaharlal Nehru Government Engineering College · Sundernagar, Himachal Pradesh</div>
             <p style="font-size:13.5px; line-height:1.6; color:#6b7177; margin:0;">Engineering foundation: mathematics, statistics &amp; data analysis, and systems thinking — the basis for a quantitative approach to policy.</p>
           </div>
         </div>
@@ -120,12 +166,12 @@ img, svg { max-width:100%; }
   </section>
 
   <!-- AFFILIATIONS + INTERESTS -->
-  <section style="background:#F4F1E9; border-top:1px solid #DED8C6;">
+  <section style="background:#F3F0E6; border-top:1px solid #1A1C1A;">
     <div style="max-width:980px; margin:0 auto; padding:56px 48px; display:grid; grid-template-columns:1fr 1fr; gap:56px;">
       <div>
         <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#9a9382; margin-bottom:20px;">Affiliations</div>
-        <div style="display:flex; justify-content:space-between; gap:12px; padding:14px 0; border-top:1px solid #E4DECE;"><div><div style="font-size:14.5px; color:#1B2A30;">Net Zero India Project, IIT Delhi</div><div style="font-size:13px; color:#6b7177;">Senior Project Scientist</div></div><div style="font-family:'IBM Plex Mono',monospace; font-size:12px; color:#9a9382; white-space:nowrap;">2026 —</div></div>
-        <div style="display:flex; justify-content:space-between; gap:12px; padding:14px 0; border-top:1px solid #E4DECE; border-bottom:1px solid #E4DECE;"><div><div style="font-size:14.5px; color:#1B2A30;">School of Public Policy, IIT Delhi</div><div style="font-size:13px; color:#6b7177;">Research Affiliate</div></div><div style="font-family:'IBM Plex Mono',monospace; font-size:12px; color:#9a9382; white-space:nowrap;">2024 —</div></div>
+        <div style="display:flex; justify-content:space-between; gap:12px; padding:14px 0; border-top:1px solid #C9C3B0;"><div><div style="font-size:14.5px; color:#1A1C1A;">Net Zero India Project, IIT Delhi</div><div style="font-size:13px; color:#6b7177;">Senior Project Scientist</div></div><div style="font-family:'IBM Plex Mono',monospace; font-size:12px; color:#9a9382; white-space:nowrap;">2026 —</div></div>
+        <div style="display:flex; justify-content:space-between; gap:12px; padding:14px 0; border-top:1px solid #C9C3B0; border-bottom:1px solid #C9C3B0;"><div><div style="font-size:14.5px; color:#1A1C1A;">School of Public Policy, IIT Delhi</div><div style="font-size:13px; color:#6b7177;">Research Affiliate</div></div><div style="font-family:'IBM Plex Mono',monospace; font-size:12px; color:#9a9382; white-space:nowrap;">2024 —</div></div>
       </div>
       <div>
         <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#9a9382; margin-bottom:20px;">What I look for</div>
@@ -141,11 +187,11 @@ img, svg { max-width:100%; }
   </section>
 
   <!-- FOOTER -->
-  <footer style="background:#152128; color:#A9BCC1;">
+  <footer style="background:#181D1A; color:#A9BCC1;">
     <div style="max-width:1180px; margin:0 auto; padding:56px 48px;">
       <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:32px;">
         <div>
-          <div style="font-family:'Newsreader',serif; font-size:28px; color:#F4F1E9; margin-bottom:10px;">Let&rsquo;s talk.</div>
+          <div style="font-family:'Barlow Condensed',sans-serif; font-size:28px; color:#F3F0E6; margin-bottom:10px;">Let&rsquo;s talk.</div>
           <div style="font-size:15px; line-height:1.6; max-width:42ch;">Open to collaborations with researchers, policymakers, and institutions working on energy, climate, infrastructure, and development.</div>
         </div>
         <div style="display:flex; flex-direction:column; gap:10px; font-family:'IBM Plex Mono',monospace; font-size:13px;">
