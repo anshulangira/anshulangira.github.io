@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231B2A30'/%3E%3Ccircle cx='68' cy='33' r='9' fill='%23D9A24A'/%3E%3Cpath d='M12 74 L38 40 L52 60 L66 38 L88 74 Z' fill='%232E5D45'/%3E%3C/svg%3E">
+{% seo %}
+{% feed_meta %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Work+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+<style>
+html { scroll-behavior:smooth; }
+img, svg { max-width:100%; }
+.navlinks a:hover { color:#92400E !important; }
+@media (max-width: 860px) {
+  [style*="grid-template-columns"] { grid-template-columns: 1fr !important; gap: 28px !important; }
+  [style*="padding:18px 48px"] { padding:14px 20px !important; flex-wrap:wrap; gap:10px; }
+  [style*="48px"][style*="max-width:1180px"] { padding-left:20px !important; padding-right:20px !important; }
+  .navlinks { gap:16px !important; flex-wrap:wrap; font-size:13px !important; }
+  h1 { font-size:44px !important; }
+  [style*="position:sticky; top:96px"] { position:static !important; }
+}
+
+:root{--ink:#1A1C1A;--paper:#F3F0E6;--paper-2:#FAF8F1;--moss:#2F3E32;--slate:#4A584E;--amber:#D97706;--amber-text:#92400E;--rule:#C9C3B0;--night:#181D1A;
+--f-display:'Barlow Condensed',sans-serif;--f-mono:'IBM Plex Mono',monospace;--f-body:'Work Sans',sans-serif}
+body{background:var(--paper)}
+h1,h2,h3{text-transform:uppercase;letter-spacing:.01em;font-weight:600 !important}
+h1{line-height:.95 !important}
+::selection{background:var(--amber);color:var(--ink)}
+.navlinks a{font-family:var(--f-mono);font-size:12px !important;text-transform:uppercase;letter-spacing:.08em}
+.survey-grid{position:absolute;inset:0;pointer-events:none;
+ background-image:linear-gradient(rgba(26,28,26,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(26,28,26,.07) 1px,transparent 1px),
+ linear-gradient(rgba(26,28,26,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(26,28,26,.035) 1px,transparent 1px);
+ background-size:120px 120px,120px 120px,24px 24px,24px 24px;background-position:-1px -1px}
+.survey-tag{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);display:inline-flex;align-items:center;gap:10px;border:1px solid var(--ink);padding:6px 10px;margin-bottom:22px;background:var(--paper)}
+.survey-tag i{display:inline-block;width:7px;height:7px;background:var(--amber)}
+.casefiles{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink);border-left:1px solid var(--ink)}
+.casefile{border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);background:var(--paper-2);display:flex;flex-direction:column}
+.casefile .cf-head{display:flex;justify-content:space-between;gap:10px;font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:9px 18px;border-bottom:1px solid var(--ink);color:var(--ink)}
+.casefile .cf-head .st{display:inline-flex;align-items:center;gap:7px}
+.casefile .cf-head .st i{width:7px;height:7px;background:var(--amber);display:inline-block}
+.casefile .cf-head .st.done i{background:var(--slate)}
+.casefile h3{font-family:var(--f-display);font-size:25px;line-height:1.08;margin:0;padding:16px 18px 14px;color:var(--ink)}
+.casefile table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.55}
+.casefile th{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#56605A;text-align:left;vertical-align:top;width:104px;padding:10px 12px 10px 18px;border-top:1px solid #C9C3B0}
+.casefile td{padding:10px 18px 10px 0;border-top:1px solid #C9C3B0;color:#3A403C;vertical-align:top}
+.casefile td.q{font-style:italic;color:var(--moss)}
+.casefile td ul{margin:0;padding-left:16px}
+.casefile td li{margin:2px 0}
+.casefile .tags{display:flex;flex-wrap:wrap;gap:6px}
+.casefile .tags span{font-family:var(--f-mono);font-size:11px;border:1px solid var(--ink);padding:2px 7px;color:var(--ink)}
+.fbtn{border-radius:0 !important;text-transform:uppercase}
+@media (max-width:860px){
+ .casefiles{grid-template-columns:1fr}
+ .hero-ridge{height:130px !important}
+ .hero-copy{padding-bottom:170px !important;padding-top:48px !important}
+ .survey-coord,.survey-marks,.trig-lbl{display:none}
+ .casefile th{width:84px}
+}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important}}
+@media print{
+ *{color:#000 !important;background:transparent !important;box-shadow:none !important}
+ [aria-hidden="true"],.survey-grid,.navlinks,footer,.tk-tip{display:none !important}
+ [style*="position:sticky"]{position:static !important}
+ a{text-decoration:underline}
+ section{break-inside:avoid-page}
+}
+</style>
+<link rel="stylesheet" href="/assets/blog.css">
+{% if page.math %}<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>{% endif %}
+</head>
+<body>
+<div style="background:#F3F0E6; color:#1A1C1A; font-family:'Work Sans',system-ui,sans-serif; min-height:100vh;">
+<div style="position:sticky; top:0; z-index:50; background:rgba(243,240,230,0.96); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-bottom:1px solid #1A1C1A;">
+    <div style="max-width:1180px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:18px 48px;">
+      <a href="/" style="font-family:'IBM Plex Mono',monospace; font-size:14px; letter-spacing:0.06em; color:#1A1C1A; font-weight:500; text-decoration:none;">&#9710; ANSHUL ANGIRA</a>
+      <div class="navlinks" style="display:flex; gap:26px; font-size:14px;">
+        <a href="/" style="color:#56636a; text-decoration:none;">Home</a>
+        <a href="/about.html" style="color:#56636a; text-decoration:none;">About</a>
+        <a href="/research.html" style="color:#56636a; text-decoration:none;">Research</a>
+        <a href="/projects.html" style="color:#56636a; text-decoration:none;">Projects</a>
+        <a href="/experience.html" style="color:#56636a; text-decoration:none;">Experience</a>
+        <a href="/tracker/" style="color:{% if page.nav == 'tracker' %}#92400E{% else %}#56636a{% endif %}; text-decoration:none;">Tracker</a>
+        <a href="/blog/" style="color:{% if page.nav == 'writing' %}#92400E{% else %}#56636a{% endif %}; text-decoration:none;">Writing</a>
+        <a href="/contact.html" style="color:#56636a; text-decoration:none;">Contact</a>
+      </div>
+    </div>
+  </div>
+{{ content }}
+<footer style="background:#181D1A; color:#A9BCC1;">
+    <div style="max-width:1180px; margin:0 auto; padding:56px 48px;">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:32px;">
+        <div>
+          <div style="font-family:'Barlow Condensed',sans-serif; font-size:28px; color:#F3F0E6; margin-bottom:10px;">Let&rsquo;s talk.</div>
+          <div style="font-size:15px; line-height:1.6; max-width:42ch;">Open to collaborations with researchers, policymakers, and institutions working on energy, climate, infrastructure, and development.</div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:10px; font-family:'IBM Plex Mono',monospace; font-size:13px;">
+          <a href="mailto:anshulangira2@gmail.com" style="color:#E7E0CF; text-decoration:none;">anshulangira2@gmail.com</a>
+          <a href="https://www.linkedin.com/in/anshulangira/" target="_blank" rel="noopener" style="color:#E7E0CF; text-decoration:none;">linkedin.com/in/anshulangira</a>
+          <a href="https://github.com/anshulangira" target="_blank" rel="noopener" style="color:#E7E0CF; text-decoration:none;">github.com/anshulangira</a>
+          <a href="https://orcid.org/0009-0003-6157-8017" target="_blank" rel="noopener" style="color:#E7E0CF; text-decoration:none;">ORCID 0009-0003-6157-8017</a>
+        </div>
+      </div>
+      <div style="border-top:1px solid #2a3a44; margin-top:36px; padding-top:20px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:12px; color:#6f868e;">
+        <span>© 2026 Anshul Angira</span>
+        <span style="font-family:'IBM Plex Mono',monospace;">Policy Researcher · Energy &amp; Transport Systems</span>
+      </div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

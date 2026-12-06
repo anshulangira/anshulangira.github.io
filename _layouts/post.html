@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<section class="page-head">
+  <div class="wrap" style="padding-top:60px; padding-bottom:52px;">
+    <div class="kicker"><a href="/blog/" style="color:inherit; text-decoration:none;">Writing</a> · {{ page.date | date: "%-d %b %Y" }}</div>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+    <div class="meta">{% assign words = content | number_of_words %}{{ words | divided_by: 220 | plus: 1 }} min read{% if page.tags.size > 0 %} · {{ page.tags | join: " · " }}{% endif %}</div>
+  </div>
+</section>
+<section style="background:#FAF8F1;">
+  <div class="wrap" style="padding-top:56px; padding-bottom:72px;">
+    <article class="prose">
+{{ content }}
+    </article>
+    <div class="post-foot">
+      <a href="/blog/">&larr; All writing</a>
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | uri_escape }}" target="_blank" rel="noopener">Share on LinkedIn &rarr;</a>
+    </div>
+  </div>
+</section>
