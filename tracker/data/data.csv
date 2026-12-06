@@ -1,0 +1,712 @@
+state,state_code,indicator_id,year,value,unit,source_id,note
+Andhra Pradesh,IN-AP,ag_elec_gwh,2023-24,15541.18,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Andhra Pradesh,IN-AP,ag_elec_share_pct,2023-24,20.01,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Andhra Pradesh,IN-AP,ag_kwh_per_pumpset,2023-24,8160.25,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Andhra Pradesh,IN-AP,gw_irrigation_extraction_bcm,2024,6.75,bcm,CGWB_DGWR2024,Annexure I col 10
+Andhra Pradesh,IN-AP,gw_stage_extraction_pct,2024,29.83,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Andhra Pradesh,IN-AP,gw_units_critical,2024,2,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Andhra Pradesh,IN-AP,gw_units_overexploited,2024,9,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Andhra Pradesh,IN-AP,gw_units_total,2024,679,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Andhra Pradesh,IN-AP,kusum_b_installed,2025-12-31,0,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Andhra Pradesh,IN-AP,kusum_b_sanctioned,2025-12-31,0,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Andhra Pradesh,IN-AP,kusum_c_sanctioned_fls,2025-12-31,200000,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Andhra Pradesh,IN-AP,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Andhra Pradesh,IN-AP,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Andhra Pradesh,IN-AP,kusum_c_solarised_pct_of_sanctioned,2025-12-31,0.0,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Andhra Pradesh,IN-AP,mi_diesel_share_pct,2017-18,6.5,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Andhra Pradesh,IN-AP,mi_gw_diesel_pumps,2017-18,68970,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Andhra Pradesh,IN-AP,mi_gw_electric_pumps,2017-18,995902,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Andhra Pradesh,IN-AP,mi_gw_solar_pumps,2017-18,7567,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Andhra Pradesh,IN-AP,mi_sw_diesel_pumps,2017-18,1408,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Andhra Pradesh,IN-AP,mi_sw_electric_pumps,2017-18,8815,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Andhra Pradesh,IN-AP,pumpsets_energised,2024-03-31,1904499,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Arunachal Pradesh,IN-AR,ag_elec_gwh,2023-24,0.08,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5; very small pumpset base; per-pumpset ratio not meaningful
+Arunachal Pradesh,IN-AR,ag_elec_share_pct,2023-24,0.01,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6; very small pumpset base; per-pumpset ratio not meaningful
+Arunachal Pradesh,IN-AR,ag_kwh_per_pumpset,2023-24,4441.24,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9; very small pumpset base; per-pumpset ratio not meaningful
+Arunachal Pradesh,IN-AR,gw_irrigation_extraction_bcm,2024,0.01,bcm,CGWB_DGWR2024,Annexure I col 10
+Arunachal Pradesh,IN-AR,gw_stage_extraction_pct,2024,0.39,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Arunachal Pradesh,IN-AR,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Arunachal Pradesh,IN-AR,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Arunachal Pradesh,IN-AR,gw_units_total,2024,42,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Arunachal Pradesh,IN-AR,kusum_b_installed,2025-12-31,682,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Arunachal Pradesh,IN-AR,kusum_b_installed_pct_of_sanctioned,2025-12-31,97.4,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Arunachal Pradesh,IN-AR,kusum_b_sanctioned,2025-12-31,700,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Arunachal Pradesh,IN-AR,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Arunachal Pradesh,IN-AR,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Arunachal Pradesh,IN-AR,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Arunachal Pradesh,IN-AR,mi_gw_diesel_pumps,2017-18,30,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Arunachal Pradesh,IN-AR,mi_gw_electric_pumps,2017-18,7,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Arunachal Pradesh,IN-AR,mi_gw_solar_pumps,2017-18,0,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Arunachal Pradesh,IN-AR,mi_sw_diesel_pumps,2017-18,2,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Arunachal Pradesh,IN-AR,mi_sw_electric_pumps,2017-18,0,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Arunachal Pradesh,IN-AR,pumpsets_energised,2024-03-31,17,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4; very small pumpset base; per-pumpset ratio not meaningful
+Assam,IN-AS,ag_elec_gwh,2023-24,69.62,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Assam,IN-AS,ag_elec_share_pct,2023-24,0.62,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Assam,IN-AS,ag_kwh_per_pumpset,2023-24,1626.48,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Assam,IN-AS,gw_irrigation_extraction_bcm,2024,2.06,bcm,CGWB_DGWR2024,Annexure I col 10
+Assam,IN-AS,gw_stage_extraction_pct,2024,12.61,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Assam,IN-AS,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Assam,IN-AS,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Assam,IN-AS,gw_units_total,2024,245,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Assam,IN-AS,kusum_b_installed,2025-12-31,151,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Assam,IN-AS,kusum_b_installed_pct_of_sanctioned,2025-12-31,3.8,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Assam,IN-AS,kusum_b_sanctioned,2025-12-31,4000,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Assam,IN-AS,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Assam,IN-AS,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Assam,IN-AS,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Assam,IN-AS,mi_diesel_share_pct,2017-18,50.9,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Assam,IN-AS,mi_gw_diesel_pumps,2017-18,78319,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Assam,IN-AS,mi_gw_electric_pumps,2017-18,71656,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Assam,IN-AS,mi_gw_solar_pumps,2017-18,10,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Assam,IN-AS,mi_sw_diesel_pumps,2017-18,1686,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Assam,IN-AS,mi_sw_electric_pumps,2017-18,5540,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Assam,IN-AS,pumpsets_energised,2024-03-31,42803,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Bihar,IN-BR,ag_elec_gwh,2023-24,5673.03,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Bihar,IN-BR,ag_elec_share_pct,2023-24,14.33,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Bihar,IN-BR,ag_kwh_per_pumpset,2023-24,13275.34,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Bihar,IN-BR,gw_irrigation_extraction_bcm,2024,10.21,bcm,CGWB_DGWR2024,Annexure I col 10
+Bihar,IN-BR,gw_stage_extraction_pct,2024,45.54,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Bihar,IN-BR,gw_units_critical,2024,9,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Bihar,IN-BR,gw_units_overexploited,2024,4,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Bihar,IN-BR,gw_units_total,2024,535,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Bihar,IN-BR,kusum_b_installed,2025-12-31,0,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Bihar,IN-BR,kusum_b_sanctioned,2025-12-31,0,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Bihar,IN-BR,kusum_c_sanctioned_fls,2025-12-31,140300,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Bihar,IN-BR,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Bihar,IN-BR,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Bihar,IN-BR,kusum_c_solarised_pct_of_sanctioned,2025-12-31,0.0,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Bihar,IN-BR,mi_diesel_share_pct,2017-18,81.9,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Bihar,IN-BR,mi_gw_diesel_pumps,2017-18,530466,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Bihar,IN-BR,mi_gw_electric_pumps,2017-18,116994,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Bihar,IN-BR,mi_gw_solar_pumps,2017-18,584,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Bihar,IN-BR,mi_sw_diesel_pumps,2017-18,3149,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Bihar,IN-BR,mi_sw_electric_pumps,2017-18,596,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Bihar,IN-BR,pumpsets_energised,2024-03-31,427336,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Chhattisgarh,IN-CG,ag_elec_gwh,2023-24,7540.57,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Chhattisgarh,IN-CG,ag_elec_share_pct,2023-24,14.91,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Chhattisgarh,IN-CG,ag_kwh_per_pumpset,2023-24,13722.51,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Chhattisgarh,IN-CG,gw_irrigation_extraction_bcm,2024,5.21,bcm,CGWB_DGWR2024,Annexure I col 10
+Chhattisgarh,IN-CG,gw_stage_extraction_pct,2024,47.32,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Chhattisgarh,IN-CG,gw_units_critical,2024,5,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Chhattisgarh,IN-CG,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Chhattisgarh,IN-CG,gw_units_total,2024,146,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Chhattisgarh,IN-CG,kusum_b_installed,2025-12-31,0,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Chhattisgarh,IN-CG,kusum_b_sanctioned,2025-12-31,0,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Chhattisgarh,IN-CG,kusum_c_sanctioned_fls,2025-12-31,10000,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Chhattisgarh,IN-CG,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Chhattisgarh,IN-CG,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Chhattisgarh,IN-CG,kusum_c_solarised_pct_of_sanctioned,2025-12-31,0.0,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Chhattisgarh,IN-CG,mi_diesel_share_pct,2017-18,1.8,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Chhattisgarh,IN-CG,mi_gw_diesel_pumps,2017-18,2211,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Chhattisgarh,IN-CG,mi_gw_electric_pumps,2017-18,323504,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Chhattisgarh,IN-CG,mi_gw_solar_pumps,2017-18,3893,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Chhattisgarh,IN-CG,mi_sw_diesel_pumps,2017-18,3916,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Chhattisgarh,IN-CG,mi_sw_electric_pumps,2017-18,6919,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Chhattisgarh,IN-CG,pumpsets_energised,2024-03-31,549504,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Goa,IN-GA,ag_elec_gwh,2023-24,41.63,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Goa,IN-GA,ag_elec_share_pct,2023-24,0.84,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Goa,IN-GA,ag_kwh_per_pumpset,2023-24,3129.62,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Goa,IN-GA,gw_irrigation_extraction_bcm,2024,0.03,bcm,CGWB_DGWR2024,Annexure I col 10
+Goa,IN-GA,gw_stage_extraction_pct,2024,22.91,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Goa,IN-GA,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Goa,IN-GA,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Goa,IN-GA,gw_units_total,2024,12,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Goa,IN-GA,kusum_b_installed,2025-12-31,157,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Goa,IN-GA,kusum_b_installed_pct_of_sanctioned,2025-12-31,17.4,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Goa,IN-GA,kusum_b_sanctioned,2025-12-31,900,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Goa,IN-GA,kusum_c_sanctioned_fls,2025-12-31,11000,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Goa,IN-GA,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Goa,IN-GA,kusum_c_solarised,2025-12-31,700,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Goa,IN-GA,kusum_c_solarised_pct_of_sanctioned,2025-12-31,6.4,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Goa,IN-GA,mi_diesel_share_pct,2017-18,6.1,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Goa,IN-GA,mi_gw_diesel_pumps,2017-18,182,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Goa,IN-GA,mi_gw_electric_pumps,2017-18,3339,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Goa,IN-GA,mi_gw_solar_pumps,2017-18,2,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Goa,IN-GA,mi_sw_diesel_pumps,2017-18,90,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Goa,IN-GA,mi_sw_electric_pumps,2017-18,831,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Goa,IN-GA,pumpsets_energised,2024-03-31,13303,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Gujarat,IN-GJ,ag_elec_gwh,2023-24,21439.36,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Gujarat,IN-GJ,ag_elec_share_pct,2023-24,14.17,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Gujarat,IN-GJ,ag_kwh_per_pumpset,2023-24,11204.46,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Gujarat,IN-GJ,gw_irrigation_extraction_bcm,2024,12.81,bcm,CGWB_DGWR2024,Annexure I col 10
+Gujarat,IN-GJ,gw_stage_extraction_pct,2024,54.21,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Gujarat,IN-GJ,gw_units_critical,2024,10,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Gujarat,IN-GJ,gw_units_overexploited,2024,22,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Gujarat,IN-GJ,gw_units_total,2024,252,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Gujarat,IN-GJ,kusum_b_installed,2025-12-31,12700,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Gujarat,IN-GJ,kusum_b_installed_pct_of_sanctioned,2025-12-31,55.7,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Gujarat,IN-GJ,kusum_b_sanctioned,2025-12-31,22792,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Gujarat,IN-GJ,kusum_c_sanctioned_fls,2025-12-31,467114,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Gujarat,IN-GJ,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Gujarat,IN-GJ,kusum_c_solarised,2025-12-31,225000,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Gujarat,IN-GJ,kusum_c_solarised_pct_of_sanctioned,2025-12-31,48.2,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Gujarat,IN-GJ,mi_diesel_share_pct,2017-18,1.4,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Gujarat,IN-GJ,mi_gw_diesel_pumps,2017-18,1976,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Gujarat,IN-GJ,mi_gw_electric_pumps,2017-18,1307472,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Gujarat,IN-GJ,mi_gw_solar_pumps,2017-18,12,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Gujarat,IN-GJ,mi_sw_diesel_pumps,2017-18,17125,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Gujarat,IN-GJ,mi_sw_electric_pumps,2017-18,16,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Gujarat,IN-GJ,pumpsets_energised,2024-03-31,1913466,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Haryana,IN-HR,ag_elec_gwh,2023-24,9894.53,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Haryana,IN-HR,ag_elec_share_pct,2023-24,16.7,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Haryana,IN-HR,ag_kwh_per_pumpset,2023-24,14616.42,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Haryana,IN-HR,gw_irrigation_extraction_bcm,2024,11.47,bcm,CGWB_DGWR2024,Annexure I col 10
+Haryana,IN-HR,gw_stage_extraction_pct,2024,135.96,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Haryana,IN-HR,gw_units_critical,2024,11,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Haryana,IN-HR,gw_units_overexploited,2024,88,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Haryana,IN-HR,gw_units_total,2024,143,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Haryana,IN-HR,kusum_b_installed,2025-12-31,183717,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Haryana,IN-HR,kusum_b_installed_pct_of_sanctioned,2025-12-31,92.9,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Haryana,IN-HR,kusum_b_sanctioned,2025-12-31,197655,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Haryana,IN-HR,kusum_c_sanctioned_fls,2025-12-31,2899,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Haryana,IN-HR,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Haryana,IN-HR,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Haryana,IN-HR,kusum_c_solarised_pct_of_sanctioned,2025-12-31,0.0,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Haryana,IN-HR,mi_diesel_share_pct,2017-18,5.5,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Haryana,IN-HR,mi_gw_diesel_pumps,2017-18,11948,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Haryana,IN-HR,mi_gw_electric_pumps,2017-18,206396,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Haryana,IN-HR,mi_gw_solar_pumps,2017-18,159,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Haryana,IN-HR,mi_sw_diesel_pumps,2017-18,5,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Haryana,IN-HR,mi_sw_electric_pumps,2017-18,612,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Haryana,IN-HR,pumpsets_energised,2024-03-31,676946,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Himachal Pradesh,IN-HP,ag_elec_gwh,2023-24,79.4,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Himachal Pradesh,IN-HP,ag_elec_share_pct,2023-24,0.68,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Himachal Pradesh,IN-HP,ag_kwh_per_pumpset,2023-24,1682.9,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Himachal Pradesh,IN-HP,gw_irrigation_extraction_bcm,2024,0.19,bcm,CGWB_DGWR2024,Annexure I col 10
+Himachal Pradesh,IN-HP,gw_stage_extraction_pct,2024,35.48,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Himachal Pradesh,IN-HP,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Himachal Pradesh,IN-HP,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Himachal Pradesh,IN-HP,gw_units_total,2024,10,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Himachal Pradesh,IN-HP,kusum_b_installed,2025-12-31,1053,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Himachal Pradesh,IN-HP,kusum_b_installed_pct_of_sanctioned,2025-12-31,82.9,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Himachal Pradesh,IN-HP,kusum_b_sanctioned,2025-12-31,1270,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Himachal Pradesh,IN-HP,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Himachal Pradesh,IN-HP,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Himachal Pradesh,IN-HP,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Himachal Pradesh,IN-HP,mi_diesel_share_pct,2017-18,4.8,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Himachal Pradesh,IN-HP,mi_gw_diesel_pumps,2017-18,507,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Himachal Pradesh,IN-HP,mi_gw_electric_pumps,2017-18,10124,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Himachal Pradesh,IN-HP,mi_gw_solar_pumps,2017-18,6,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Himachal Pradesh,IN-HP,mi_sw_diesel_pumps,2017-18,16,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Himachal Pradesh,IN-HP,mi_sw_electric_pumps,2017-18,249,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Himachal Pradesh,IN-HP,pumpsets_energised,2024-03-31,47180,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Jharkhand,IN-JH,ag_elec_gwh,2023-24,100.98,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Jharkhand,IN-JH,ag_elec_share_pct,2023-24,0.32,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Jharkhand,IN-JH,ag_kwh_per_pumpset,2023-24,1009.84,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Jharkhand,IN-JH,gw_irrigation_extraction_bcm,2024,0.94,bcm,CGWB_DGWR2024,Annexure I col 10
+Jharkhand,IN-JH,gw_stage_extraction_pct,2024,31.43,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Jharkhand,IN-JH,gw_units_critical,2024,6,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Jharkhand,IN-JH,gw_units_overexploited,2024,5,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Jharkhand,IN-JH,gw_units_total,2024,263,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Jharkhand,IN-JH,kusum_b_installed,2025-12-31,46636,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Jharkhand,IN-JH,kusum_b_installed_pct_of_sanctioned,2025-12-31,53.6,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Jharkhand,IN-JH,kusum_b_sanctioned,2025-12-31,86985,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Jharkhand,IN-JH,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Jharkhand,IN-JH,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Jharkhand,IN-JH,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Jharkhand,IN-JH,mi_diesel_share_pct,2017-18,86.2,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Jharkhand,IN-JH,mi_gw_diesel_pumps,2017-18,107847,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Jharkhand,IN-JH,mi_gw_electric_pumps,2017-18,18009,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Jharkhand,IN-JH,mi_gw_solar_pumps,2017-18,786,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Jharkhand,IN-JH,mi_sw_diesel_pumps,2017-18,13543,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Jharkhand,IN-JH,mi_sw_electric_pumps,2017-18,1423,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Jharkhand,IN-JH,pumpsets_energised,2024-03-31,100000,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Karnataka,IN-KA,ag_elec_gwh,2023-24,31911.94,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Karnataka,IN-KA,ag_elec_share_pct,2023-24,35.04,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Karnataka,IN-KA,ag_kwh_per_pumpset,2023-24,10147.81,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Karnataka,IN-KA,gw_irrigation_extraction_bcm,2024,10.15,bcm,CGWB_DGWR2024,Annexure I col 10
+Karnataka,IN-KA,gw_stage_extraction_pct,2024,68.44,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Karnataka,IN-KA,gw_units_critical,2024,15,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Karnataka,IN-KA,gw_units_overexploited,2024,45,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Karnataka,IN-KA,gw_units_total,2024,237,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Karnataka,IN-KA,kusum_b_installed,2025-12-31,2718,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Karnataka,IN-KA,kusum_b_installed_pct_of_sanctioned,2025-12-31,10.3,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Karnataka,IN-KA,kusum_b_sanctioned,2025-12-31,26365,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Karnataka,IN-KA,kusum_c_sanctioned_fls,2025-12-31,778588,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Karnataka,IN-KA,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Karnataka,IN-KA,kusum_c_solarised,2025-12-31,65476,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Karnataka,IN-KA,kusum_c_solarised_pct_of_sanctioned,2025-12-31,8.4,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Karnataka,IN-KA,mi_diesel_share_pct,2017-18,0.5,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Karnataka,IN-KA,mi_gw_diesel_pumps,2017-18,3891,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Karnataka,IN-KA,mi_gw_electric_pumps,2017-18,1242691,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Karnataka,IN-KA,mi_gw_solar_pumps,2017-18,597,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Karnataka,IN-KA,mi_sw_diesel_pumps,2017-18,1983,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Karnataka,IN-KA,mi_sw_electric_pumps,2017-18,49426,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Karnataka,IN-KA,pumpsets_energised,2024-03-31,3144713,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Kerala,IN-KL,ag_elec_gwh,2023-24,459.26,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Kerala,IN-KL,ag_elec_share_pct,2023-24,1.6,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Kerala,IN-KL,ag_kwh_per_pumpset,2023-24,810.94,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Kerala,IN-KL,gw_irrigation_extraction_bcm,2024,1.12,bcm,CGWB_DGWR2024,Annexure I col 10
+Kerala,IN-KL,gw_stage_extraction_pct,2024,53.78,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Kerala,IN-KL,gw_units_critical,2024,3,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Kerala,IN-KL,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Kerala,IN-KL,gw_units_total,2024,152,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Kerala,IN-KL,kusum_b_installed,2025-12-31,8,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Kerala,IN-KL,kusum_b_installed_pct_of_sanctioned,2025-12-31,100.0,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Kerala,IN-KL,kusum_b_sanctioned,2025-12-31,8,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Kerala,IN-KL,kusum_c_sanctioned_fls,2025-12-31,22368,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Kerala,IN-KL,kusum_c_sanctioned_ips,2025-12-31,9448,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Kerala,IN-KL,kusum_c_solarised,2025-12-31,13553,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Kerala,IN-KL,kusum_c_solarised_pct_of_sanctioned,2025-12-31,42.6,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Kerala,IN-KL,mi_diesel_share_pct,2017-18,5.4,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Kerala,IN-KL,mi_gw_diesel_pumps,2017-18,1668,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Kerala,IN-KL,mi_gw_electric_pumps,2017-18,58815,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Kerala,IN-KL,mi_gw_solar_pumps,2017-18,17,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Kerala,IN-KL,mi_sw_diesel_pumps,2017-18,2595,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Kerala,IN-KL,mi_sw_electric_pumps,2017-18,16396,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Kerala,IN-KL,pumpsets_energised,2024-03-31,566332,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Madhya Pradesh,IN-MP,ag_elec_gwh,2023-24,28617.11,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Madhya Pradesh,IN-MP,ag_elec_share_pct,2023-24,35.77,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Madhya Pradesh,IN-MP,ag_kwh_per_pumpset,2023-24,8455.65,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Madhya Pradesh,IN-MP,gw_irrigation_extraction_bcm,2024,17.9,bcm,CGWB_DGWR2024,Annexure I col 10
+Madhya Pradesh,IN-MP,gw_stage_extraction_pct,2024,58.4,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Madhya Pradesh,IN-MP,gw_units_critical,2024,5,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Madhya Pradesh,IN-MP,gw_units_overexploited,2024,26,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Madhya Pradesh,IN-MP,gw_units_total,2024,317,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Madhya Pradesh,IN-MP,kusum_b_installed,2025-12-31,7325,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Madhya Pradesh,IN-MP,kusum_b_installed_pct_of_sanctioned,2025-12-31,12.3,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Madhya Pradesh,IN-MP,kusum_b_sanctioned,2025-12-31,59400,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Madhya Pradesh,IN-MP,kusum_c_sanctioned_fls,2025-12-31,345000,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Madhya Pradesh,IN-MP,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Madhya Pradesh,IN-MP,kusum_c_solarised,2025-12-31,38656,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Madhya Pradesh,IN-MP,kusum_c_solarised_pct_of_sanctioned,2025-12-31,11.2,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Madhya Pradesh,IN-MP,mi_diesel_share_pct,2017-18,3.1,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Madhya Pradesh,IN-MP,mi_gw_diesel_pumps,2017-18,65192,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Madhya Pradesh,IN-MP,mi_gw_electric_pumps,2017-18,2133834,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Madhya Pradesh,IN-MP,mi_gw_solar_pumps,2017-18,1566,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Madhya Pradesh,IN-MP,mi_sw_diesel_pumps,2017-18,3322,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Madhya Pradesh,IN-MP,mi_sw_electric_pumps,2017-18,28458,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Madhya Pradesh,IN-MP,pumpsets_energised,2024-03-31,3384378,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Maharashtra,IN-MH,ag_elec_gwh,2023-24,40925.77,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Maharashtra,IN-MH,ag_elec_share_pct,2023-24,22.52,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Maharashtra,IN-MH,ag_kwh_per_pumpset,2023-24,9143.11,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Maharashtra,IN-MH,gw_irrigation_extraction_bcm,2024,15.07,bcm,CGWB_DGWR2024,Annexure I col 10
+Maharashtra,IN-MH,gw_stage_extraction_pct,2024,52.99,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Maharashtra,IN-MH,gw_units_critical,2024,7,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Maharashtra,IN-MH,gw_units_overexploited,2024,8,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Maharashtra,IN-MH,gw_units_total,2024,359,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Maharashtra,IN-MH,kusum_b_installed,2025-12-31,483616,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Maharashtra,IN-MH,kusum_b_installed_pct_of_sanctioned,2025-12-31,84.1,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Maharashtra,IN-MH,kusum_b_sanctioned,2025-12-31,575000,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Maharashtra,IN-MH,kusum_c_sanctioned_fls,2025-12-31,775000,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Maharashtra,IN-MH,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Maharashtra,IN-MH,kusum_c_solarised,2025-12-31,711492,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Maharashtra,IN-MH,kusum_c_solarised_pct_of_sanctioned,2025-12-31,91.8,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Maharashtra,IN-MH,mi_diesel_share_pct,2017-18,1.5,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Maharashtra,IN-MH,mi_gw_diesel_pumps,2017-18,46170,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Maharashtra,IN-MH,mi_gw_electric_pumps,2017-18,3141908,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Maharashtra,IN-MH,mi_gw_solar_pumps,2017-18,1580,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Maharashtra,IN-MH,mi_sw_diesel_pumps,2017-18,5662,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Maharashtra,IN-MH,mi_sw_electric_pumps,2017-18,231631,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Maharashtra,IN-MH,pumpsets_energised,2024-03-31,4476130,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Manipur,IN-MN,ag_elec_gwh,2023-24,5.9,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5; very small pumpset base; per-pumpset ratio not meaningful
+Manipur,IN-MN,ag_elec_share_pct,2023-24,0.69,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6; very small pumpset base; per-pumpset ratio not meaningful
+Manipur,IN-MN,ag_kwh_per_pumpset,2023-24,54623.61,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9; very small pumpset base; per-pumpset ratio not meaningful
+Manipur,IN-MN,gw_irrigation_extraction_bcm,2024,0.017,bcm,CGWB_DGWR2024,Annexure I col 10
+Manipur,IN-MN,gw_stage_extraction_pct,2024,8.0,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Manipur,IN-MN,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Manipur,IN-MN,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Manipur,IN-MN,gw_units_total,2024,9,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Manipur,IN-MN,kusum_b_installed,2025-12-31,150,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Manipur,IN-MN,kusum_b_installed_pct_of_sanctioned,2025-12-31,33.3,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Manipur,IN-MN,kusum_b_sanctioned,2025-12-31,450,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Manipur,IN-MN,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Manipur,IN-MN,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Manipur,IN-MN,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Manipur,IN-MN,mi_sw_diesel_pumps,2017-18,159,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Manipur,IN-MN,mi_sw_electric_pumps,2017-18,7,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Manipur,IN-MN,pumpsets_energised,2024-03-31,108,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4; very small pumpset base; per-pumpset ratio not meaningful
+Meghalaya,IN-ML,ag_elec_gwh,2023-24,0.2,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5; very small pumpset base; per-pumpset ratio not meaningful
+Meghalaya,IN-ML,ag_elec_share_pct,2023-24,0.01,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6; very small pumpset base; per-pumpset ratio not meaningful
+Meghalaya,IN-ML,ag_kwh_per_pumpset,2023-24,7197.03,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9; very small pumpset base; per-pumpset ratio not meaningful
+Meghalaya,IN-ML,gw_irrigation_extraction_bcm,2024,0.02,bcm,CGWB_DGWR2024,Annexure I col 10
+Meghalaya,IN-ML,gw_stage_extraction_pct,2024,4.6,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Meghalaya,IN-ML,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Meghalaya,IN-ML,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Meghalaya,IN-ML,gw_units_total,2024,40,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Meghalaya,IN-ML,kusum_b_installed,2025-12-31,98,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Meghalaya,IN-ML,kusum_b_installed_pct_of_sanctioned,2025-12-31,3.6,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Meghalaya,IN-ML,kusum_b_sanctioned,2025-12-31,2735,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Meghalaya,IN-ML,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Meghalaya,IN-ML,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Meghalaya,IN-ML,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Meghalaya,IN-ML,mi_gw_diesel_pumps,2017-18,774,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Meghalaya,IN-ML,mi_gw_electric_pumps,2017-18,28,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Meghalaya,IN-ML,mi_gw_solar_pumps,2017-18,0,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Meghalaya,IN-ML,mi_sw_diesel_pumps,2017-18,2,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Meghalaya,IN-ML,mi_sw_electric_pumps,2017-18,1,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Meghalaya,IN-ML,pumpsets_energised,2024-03-31,28,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4; very small pumpset base; per-pumpset ratio not meaningful
+Mizoram,IN-MZ,ag_elec_gwh,2023-24,1.08,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5; very small pumpset base; per-pumpset ratio not meaningful
+Mizoram,IN-MZ,ag_elec_share_pct,2023-24,0.22,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6; very small pumpset base; per-pumpset ratio not meaningful
+Mizoram,IN-MZ,ag_kwh_per_pumpset,2023-24,20065.79,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9; very small pumpset base; per-pumpset ratio not meaningful
+Mizoram,IN-MZ,gw_irrigation_extraction_bcm,2024,0.0,bcm,CGWB_DGWR2024,Annexure I col 10
+Mizoram,IN-MZ,gw_stage_extraction_pct,2024,3.95,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Mizoram,IN-MZ,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Mizoram,IN-MZ,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Mizoram,IN-MZ,gw_units_total,2024,26,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Mizoram,IN-MZ,kusum_b_installed,2025-12-31,40,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Mizoram,IN-MZ,kusum_b_installed_pct_of_sanctioned,2025-12-31,2.4,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Mizoram,IN-MZ,kusum_b_sanctioned,2025-12-31,1700,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Mizoram,IN-MZ,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Mizoram,IN-MZ,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Mizoram,IN-MZ,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Mizoram,IN-MZ,mi_gw_diesel_pumps,2017-18,1,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Mizoram,IN-MZ,mi_gw_electric_pumps,2017-18,25,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Mizoram,IN-MZ,mi_gw_solar_pumps,2017-18,1,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Mizoram,IN-MZ,pumpsets_energised,2024-03-31,54,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4; very small pumpset base; per-pumpset ratio not meaningful
+Nagaland,IN-NL,ag_elec_gwh,2023-24,0.02,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5; very small pumpset base; per-pumpset ratio not meaningful
+Nagaland,IN-NL,ag_elec_share_pct,2023-24,0.0,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6; very small pumpset base; per-pumpset ratio not meaningful
+Nagaland,IN-NL,ag_kwh_per_pumpset,2023-24,96.86,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9; very small pumpset base; per-pumpset ratio not meaningful
+Nagaland,IN-NL,gw_irrigation_extraction_bcm,2024,0.01,bcm,CGWB_DGWR2024,Annexure I col 10
+Nagaland,IN-NL,gw_stage_extraction_pct,2024,4.72,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Nagaland,IN-NL,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Nagaland,IN-NL,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Nagaland,IN-NL,gw_units_total,2024,52,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Nagaland,IN-NL,kusum_b_installed,2025-12-31,149,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Nagaland,IN-NL,kusum_b_installed_pct_of_sanctioned,2025-12-31,56.2,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Nagaland,IN-NL,kusum_b_sanctioned,2025-12-31,265,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Nagaland,IN-NL,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Nagaland,IN-NL,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Nagaland,IN-NL,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Nagaland,IN-NL,mi_gw_diesel_pumps,2017-18,16,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Nagaland,IN-NL,mi_gw_electric_pumps,2017-18,3,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Nagaland,IN-NL,mi_gw_solar_pumps,2017-18,10,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Nagaland,IN-NL,mi_sw_diesel_pumps,2017-18,30,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Nagaland,IN-NL,mi_sw_electric_pumps,2017-18,3,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Nagaland,IN-NL,pumpsets_energised,2024-03-31,194,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4; very small pumpset base; per-pumpset ratio not meaningful
+Odisha,IN-OD,ag_elec_gwh,2023-24,694.52,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Odisha,IN-OD,ag_elec_share_pct,2023-24,0.82,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Odisha,IN-OD,ag_kwh_per_pumpset,2023-24,4046.95,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Odisha,IN-OD,gw_irrigation_extraction_bcm,2024,6.28,bcm,CGWB_DGWR2024,Annexure I col 10
+Odisha,IN-OD,gw_stage_extraction_pct,2024,48.23,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Odisha,IN-OD,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Odisha,IN-OD,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Odisha,IN-OD,gw_units_total,2024,314,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Odisha,IN-OD,kusum_b_installed,2025-12-31,12042,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Odisha,IN-OD,kusum_b_installed_pct_of_sanctioned,2025-12-31,65.3,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Odisha,IN-OD,kusum_b_sanctioned,2025-12-31,18441,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Odisha,IN-OD,kusum_c_sanctioned_fls,2025-12-31,5223,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Odisha,IN-OD,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Odisha,IN-OD,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Odisha,IN-OD,kusum_c_solarised_pct_of_sanctioned,2025-12-31,0.0,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Odisha,IN-OD,mi_diesel_share_pct,2017-18,42.7,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Odisha,IN-OD,mi_gw_diesel_pumps,2017-18,128012,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Odisha,IN-OD,mi_gw_electric_pumps,2017-18,209852,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Odisha,IN-OD,mi_gw_solar_pumps,2017-18,540,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Odisha,IN-OD,mi_sw_diesel_pumps,2017-18,40411,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Odisha,IN-OD,mi_sw_electric_pumps,2017-18,16134,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Odisha,IN-OD,pumpsets_energised,2024-03-31,171616,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Punjab,IN-PB,ag_elec_gwh,2023-24,12797.35,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Punjab,IN-PB,ag_elec_share_pct,2023-24,20.26,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Punjab,IN-PB,ag_kwh_per_pumpset,2023-24,9131.88,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Punjab,IN-PB,gw_irrigation_extraction_bcm,2024,26.24,bcm,CGWB_DGWR2024,Annexure I col 10
+Punjab,IN-PB,gw_stage_extraction_pct,2024,156.87,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Punjab,IN-PB,gw_units_critical,2024,4,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Punjab,IN-PB,gw_units_overexploited,2024,115,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Punjab,IN-PB,gw_units_total,2024,153,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Punjab,IN-PB,kusum_b_installed,2025-12-31,17841,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Punjab,IN-PB,kusum_b_installed_pct_of_sanctioned,2025-12-31,98.9,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Punjab,IN-PB,kusum_b_sanctioned,2025-12-31,18048,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Punjab,IN-PB,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Punjab,IN-PB,kusum_c_sanctioned_ips,2025-12-31,186,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Punjab,IN-PB,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Punjab,IN-PB,kusum_c_solarised_pct_of_sanctioned,2025-12-31,0.0,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Punjab,IN-PB,mi_diesel_share_pct,2017-18,3.2,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Punjab,IN-PB,mi_gw_diesel_pumps,2017-18,37210,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Punjab,IN-PB,mi_gw_electric_pumps,2017-18,1135980,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Punjab,IN-PB,mi_gw_solar_pumps,2017-18,175,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Punjab,IN-PB,mi_sw_diesel_pumps,2017-18,748,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Punjab,IN-PB,mi_sw_electric_pumps,2017-18,607,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Punjab,IN-PB,pumpsets_energised,2024-03-31,1401392,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Rajasthan,IN-RJ,ag_elec_gwh,2023-24,33671.17,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Rajasthan,IN-RJ,ag_elec_share_pct,2023-24,36.45,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Rajasthan,IN-RJ,ag_kwh_per_pumpset,2023-24,18221.07,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Rajasthan,IN-RJ,gw_irrigation_extraction_bcm,2024,14.51,bcm,CGWB_DGWR2024,Annexure I col 10
+Rajasthan,IN-RJ,gw_stage_extraction_pct,2024,149.86,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Rajasthan,IN-RJ,gw_units_critical,2024,27,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Rajasthan,IN-RJ,gw_units_overexploited,2024,214,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Rajasthan,IN-RJ,gw_units_total,2024,302,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Rajasthan,IN-RJ,kusum_b_installed,2025-12-31,121940,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Rajasthan,IN-RJ,kusum_b_installed_pct_of_sanctioned,2025-12-31,84.2,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Rajasthan,IN-RJ,kusum_b_sanctioned,2025-12-31,144752,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Rajasthan,IN-RJ,kusum_c_sanctioned_fls,2025-12-31,400000,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Rajasthan,IN-RJ,kusum_c_sanctioned_ips,2025-12-31,2138,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Rajasthan,IN-RJ,kusum_c_solarised,2025-12-31,139637,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Rajasthan,IN-RJ,kusum_c_solarised_pct_of_sanctioned,2025-12-31,34.7,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Rajasthan,IN-RJ,mi_diesel_share_pct,2017-18,20.9,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Rajasthan,IN-RJ,mi_gw_diesel_pumps,2017-18,294012,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Rajasthan,IN-RJ,mi_gw_electric_pumps,2017-18,1154521,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Rajasthan,IN-RJ,mi_gw_solar_pumps,2017-18,2048,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Rajasthan,IN-RJ,mi_sw_diesel_pumps,2017-18,12040,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Rajasthan,IN-RJ,mi_sw_electric_pumps,2017-18,923,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Rajasthan,IN-RJ,pumpsets_energised,2024-03-31,1847925,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Sikkim,IN-SK,ag_elec_gwh,2023-24,0.0,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5; CEA reports zero
+Sikkim,IN-SK,ag_elec_share_pct,2023-24,0.0,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6; CEA reports zero
+Sikkim,IN-SK,ag_kwh_per_pumpset,2023-24,0.0,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9; CEA reports zero
+Sikkim,IN-SK,gw_irrigation_extraction_bcm,2024,0.01,bcm,CGWB_DGWR2024,Annexure I col 10
+Sikkim,IN-SK,gw_stage_extraction_pct,2024,5.85,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Sikkim,IN-SK,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Sikkim,IN-SK,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Sikkim,IN-SK,gw_units_total,2024,38,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Sikkim,IN-SK,pumpsets_energised,2024-03-31,0,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4; CEA reports zero
+Tamil Nadu,IN-TN,ag_elec_gwh,2023-24,15959.28,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Tamil Nadu,IN-TN,ag_elec_share_pct,2023-24,13.36,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Tamil Nadu,IN-TN,ag_kwh_per_pumpset,2023-24,6926.7,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Tamil Nadu,IN-TN,gw_irrigation_extraction_bcm,2024,13.51,bcm,CGWB_DGWR2024,Annexure I col 10
+Tamil Nadu,IN-TN,gw_stage_extraction_pct,2024,74.26,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Tamil Nadu,IN-TN,gw_units_critical,2024,20,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Tamil Nadu,IN-TN,gw_units_overexploited,2024,106,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Tamil Nadu,IN-TN,gw_units_total,2024,313,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Tamil Nadu,IN-TN,kusum_b_installed,2025-12-31,5070,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Tamil Nadu,IN-TN,kusum_b_installed_pct_of_sanctioned,2025-12-31,97.7,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Tamil Nadu,IN-TN,kusum_b_sanctioned,2025-12-31,5187,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Tamil Nadu,IN-TN,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Tamil Nadu,IN-TN,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Tamil Nadu,IN-TN,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Tamil Nadu,IN-TN,mi_diesel_share_pct,2017-18,4.0,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Tamil Nadu,IN-TN,mi_gw_diesel_pumps,2017-18,78409,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Tamil Nadu,IN-TN,mi_gw_electric_pumps,2017-18,1906132,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Tamil Nadu,IN-TN,mi_gw_solar_pumps,2017-18,695,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Tamil Nadu,IN-TN,mi_sw_diesel_pumps,2017-18,1124,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Tamil Nadu,IN-TN,mi_sw_electric_pumps,2017-18,1065,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Tamil Nadu,IN-TN,pumpsets_energised,2024-03-31,2304022,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Telangana,IN-TG,ag_elec_gwh,2023-24,26811.5,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Telangana,IN-TG,ag_elec_share_pct,2023-24,33.85,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Telangana,IN-TG,ag_kwh_per_pumpset,2023-24,10021.53,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Telangana,IN-TG,gw_irrigation_extraction_bcm,2024,7.59,bcm,CGWB_DGWR2024,Annexure I col 10
+Telangana,IN-TG,gw_stage_extraction_pct,2024,45.91,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Telangana,IN-TG,gw_units_critical,2024,13,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Telangana,IN-TG,gw_units_overexploited,2024,32,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Telangana,IN-TG,gw_units_total,2024,620,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Telangana,IN-TG,kusum_b_installed,2025-12-31,0,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Telangana,IN-TG,kusum_b_installed_pct_of_sanctioned,2025-12-31,0.0,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Telangana,IN-TG,kusum_b_sanctioned,2025-12-31,20000,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Telangana,IN-TG,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Telangana,IN-TG,kusum_c_sanctioned_ips,2025-12-31,28000,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Telangana,IN-TG,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Telangana,IN-TG,kusum_c_solarised_pct_of_sanctioned,2025-12-31,0.0,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Telangana,IN-TG,mi_diesel_share_pct,2017-18,0.5,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Telangana,IN-TG,mi_gw_diesel_pumps,2017-18,6127,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Telangana,IN-TG,mi_gw_electric_pumps,2017-18,1550929,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Telangana,IN-TG,mi_gw_solar_pumps,2017-18,190,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Telangana,IN-TG,mi_sw_diesel_pumps,2017-18,1280,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Telangana,IN-TG,mi_sw_electric_pumps,2017-18,36282,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Telangana,IN-TG,pumpsets_energised,2024-03-31,2675391,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Tripura,IN-TR,ag_elec_gwh,2023-24,60.02,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Tripura,IN-TR,ag_elec_share_pct,2023-24,4.84,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Tripura,IN-TR,ag_kwh_per_pumpset,2023-24,7061.68,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Tripura,IN-TR,gw_irrigation_extraction_bcm,2024,0.03,bcm,CGWB_DGWR2024,Annexure I col 10
+Tripura,IN-TR,gw_stage_extraction_pct,2024,9.48,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Tripura,IN-TR,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Tripura,IN-TR,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Tripura,IN-TR,gw_units_total,2024,59,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Tripura,IN-TR,kusum_b_installed,2025-12-31,6810,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Tripura,IN-TR,kusum_b_installed_pct_of_sanctioned,2025-12-31,61.3,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Tripura,IN-TR,kusum_b_sanctioned,2025-12-31,11114,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Tripura,IN-TR,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Tripura,IN-TR,kusum_c_sanctioned_ips,2025-12-31,3600,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Tripura,IN-TR,kusum_c_solarised,2025-12-31,788,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Tripura,IN-TR,kusum_c_solarised_pct_of_sanctioned,2025-12-31,21.9,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Tripura,IN-TR,mi_diesel_share_pct,2017-18,13.6,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Tripura,IN-TR,mi_gw_diesel_pumps,2017-18,32,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Tripura,IN-TR,mi_gw_electric_pumps,2017-18,2539,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Tripura,IN-TR,mi_gw_solar_pumps,2017-18,0,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Tripura,IN-TR,mi_sw_diesel_pumps,2017-18,610,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Tripura,IN-TR,mi_sw_electric_pumps,2017-18,1526,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Tripura,IN-TR,pumpsets_energised,2024-03-31,8499,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Uttar Pradesh,IN-UP,ag_elec_gwh,2023-24,20689.5,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Uttar Pradesh,IN-UP,ag_elec_share_pct,2023-24,15.49,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Uttar Pradesh,IN-UP,ag_kwh_per_pumpset,2023-24,14250.77,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Uttar Pradesh,IN-UP,gw_irrigation_extraction_bcm,2024,41.15,bcm,CGWB_DGWR2024,Annexure I col 10
+Uttar Pradesh,IN-UP,gw_stage_extraction_pct,2024,70.45,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Uttar Pradesh,IN-UP,gw_units_critical,2024,46,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Uttar Pradesh,IN-UP,gw_units_overexploited,2024,59,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Uttar Pradesh,IN-UP,gw_units_total,2024,836,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Uttar Pradesh,IN-UP,kusum_b_installed,2025-12-31,66568,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Uttar Pradesh,IN-UP,kusum_b_installed_pct_of_sanctioned,2025-12-31,62.1,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Uttar Pradesh,IN-UP,kusum_b_sanctioned,2025-12-31,107266,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Uttar Pradesh,IN-UP,kusum_c_sanctioned_fls,2025-12-31,370000,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Uttar Pradesh,IN-UP,kusum_c_sanctioned_ips,2025-12-31,12000,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Uttar Pradesh,IN-UP,kusum_c_solarised,2025-12-31,6246,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Uttar Pradesh,IN-UP,kusum_c_solarised_pct_of_sanctioned,2025-12-31,1.6,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+Uttar Pradesh,IN-UP,mi_diesel_share_pct,2017-18,80.4,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Uttar Pradesh,IN-UP,mi_gw_diesel_pumps,2017-18,3156427,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Uttar Pradesh,IN-UP,mi_gw_electric_pumps,2017-18,775613,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Uttar Pradesh,IN-UP,mi_gw_solar_pumps,2017-18,2166,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Uttar Pradesh,IN-UP,mi_sw_diesel_pumps,2017-18,24782,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Uttar Pradesh,IN-UP,mi_sw_electric_pumps,2017-18,1269,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Uttar Pradesh,IN-UP,pumpsets_energised,2024-03-31,1451816,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Uttarakhand,IN-UK,ag_elec_gwh,2023-24,426.66,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Uttarakhand,IN-UK,ag_elec_share_pct,2023-24,2.88,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Uttarakhand,IN-UK,ag_kwh_per_pumpset,2023-24,11164.6,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Uttarakhand,IN-UK,gw_irrigation_extraction_bcm,2024,0.74,bcm,CGWB_DGWR2024,Annexure I col 10
+Uttarakhand,IN-UK,gw_stage_extraction_pct,2024,53.54,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Uttarakhand,IN-UK,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Uttarakhand,IN-UK,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Uttarakhand,IN-UK,gw_units_total,2024,20,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Uttarakhand,IN-UK,kusum_b_installed,2025-12-31,1787,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Uttarakhand,IN-UK,kusum_b_installed_pct_of_sanctioned,2025-12-31,48.5,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Uttarakhand,IN-UK,kusum_b_sanctioned,2025-12-31,3685,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Uttarakhand,IN-UK,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Uttarakhand,IN-UK,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Uttarakhand,IN-UK,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Uttarakhand,IN-UK,mi_diesel_share_pct,2017-18,50.8,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Uttarakhand,IN-UK,mi_gw_diesel_pumps,2017-18,26325,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Uttarakhand,IN-UK,mi_gw_electric_pumps,2017-18,25334,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Uttarakhand,IN-UK,mi_gw_solar_pumps,2017-18,3,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Uttarakhand,IN-UK,mi_sw_diesel_pumps,2017-18,18,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Uttarakhand,IN-UK,mi_sw_electric_pumps,2017-18,151,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Uttarakhand,IN-UK,pumpsets_energised,2024-03-31,38215,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+West Bengal,IN-WB,ag_elec_gwh,2023-24,1547.79,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+West Bengal,IN-WB,ag_elec_share_pct,2023-24,2.23,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+West Bengal,IN-WB,ag_kwh_per_pumpset,2023-24,4143.96,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+West Bengal,IN-WB,gw_irrigation_extraction_bcm,2024,8.99,bcm,CGWB_DGWR2024,Annexure I col 10
+West Bengal,IN-WB,gw_stage_extraction_pct,2024,45.63,%,CGWB_DGWR2024,all uses; Annexure I col 16
+West Bengal,IN-WB,gw_units_critical,2024,10,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+West Bengal,IN-WB,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+West Bengal,IN-WB,gw_units_total,2024,345,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+West Bengal,IN-WB,kusum_b_installed,2025-12-31,0,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+West Bengal,IN-WB,kusum_b_sanctioned,2025-12-31,0,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+West Bengal,IN-WB,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+West Bengal,IN-WB,kusum_c_sanctioned_ips,2025-12-31,20,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+West Bengal,IN-WB,kusum_c_solarised,2025-12-31,4,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+West Bengal,IN-WB,kusum_c_solarised_pct_of_sanctioned,2025-12-31,20.0,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+West Bengal,IN-WB,mi_diesel_share_pct,2017-18,52.9,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+West Bengal,IN-WB,mi_gw_diesel_pumps,2017-18,165047,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+West Bengal,IN-WB,mi_gw_electric_pumps,2017-18,155577,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+West Bengal,IN-WB,mi_gw_solar_pumps,2017-18,1112,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+West Bengal,IN-WB,mi_sw_diesel_pumps,2017-18,14200,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+West Bengal,IN-WB,mi_sw_electric_pumps,2017-18,3738,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+West Bengal,IN-WB,pumpsets_energised,2024-03-31,373506,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Andaman and Nicobar Islands,IN-AN,ag_elec_gwh,2023-24,1.72,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Andaman and Nicobar Islands,IN-AN,ag_elec_share_pct,2023-24,0.57,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Andaman and Nicobar Islands,IN-AN,ag_kwh_per_pumpset,2023-24,2942.31,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Andaman and Nicobar Islands,IN-AN,gw_irrigation_extraction_bcm,2024,0.0,bcm,CGWB_DGWR2024,Annexure I col 10
+Andaman and Nicobar Islands,IN-AN,gw_stage_extraction_pct,2024,2.08,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Andaman and Nicobar Islands,IN-AN,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Andaman and Nicobar Islands,IN-AN,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Andaman and Nicobar Islands,IN-AN,gw_units_total,2024,9,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Andaman and Nicobar Islands,IN-AN,kusum_b_installed,2025-12-31,0,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Andaman and Nicobar Islands,IN-AN,kusum_b_sanctioned,2025-12-31,0,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Andaman and Nicobar Islands,IN-AN,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Andaman and Nicobar Islands,IN-AN,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Andaman and Nicobar Islands,IN-AN,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Andaman and Nicobar Islands,IN-AN,mi_diesel_share_pct,2017-18,8.5,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Andaman and Nicobar Islands,IN-AN,mi_gw_diesel_pumps,2017-18,61,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Andaman and Nicobar Islands,IN-AN,mi_gw_electric_pumps,2017-18,946,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Andaman and Nicobar Islands,IN-AN,mi_gw_solar_pumps,2017-18,0,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Andaman and Nicobar Islands,IN-AN,mi_sw_diesel_pumps,2017-18,230,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Andaman and Nicobar Islands,IN-AN,mi_sw_electric_pumps,2017-18,2178,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Andaman and Nicobar Islands,IN-AN,pumpsets_energised,2024-03-31,584,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Chandigarh,IN-CH,ag_elec_gwh,2023-24,1.26,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Chandigarh,IN-CH,ag_elec_share_pct,2023-24,0.08,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Chandigarh,IN-CH,ag_kwh_per_pumpset,2023-24,2983.09,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Chandigarh,IN-CH,gw_irrigation_extraction_bcm,2024,0.01,bcm,CGWB_DGWR2024,Annexure I col 10
+Chandigarh,IN-CH,gw_stage_extraction_pct,2024,66.13,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Chandigarh,IN-CH,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Chandigarh,IN-CH,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Chandigarh,IN-CH,gw_units_total,2024,1,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Chandigarh,IN-CH,mi_gw_diesel_pumps,2017-18,0,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Chandigarh,IN-CH,mi_gw_electric_pumps,2017-18,30,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Chandigarh,IN-CH,mi_gw_solar_pumps,2017-18,0,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Chandigarh,IN-CH,pumpsets_energised,2024-03-31,421,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Dadra and Nagar Haveli and Daman and Diu,IN-DH,ag_elec_gwh,2023-24,8.23,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Dadra and Nagar Haveli and Daman and Diu,IN-DH,ag_elec_share_pct,2023-24,0.08,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Dadra and Nagar Haveli and Daman and Diu,IN-DH,ag_kwh_per_pumpset,2023-24,3356.44,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Dadra and Nagar Haveli and Daman and Diu,IN-DH,gw_irrigation_extraction_bcm,2024,0.01,bcm,CGWB_DGWR2024,Annexure I col 10
+Dadra and Nagar Haveli and Daman and Diu,IN-DH,gw_stage_extraction_pct,2024,142.17,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Dadra and Nagar Haveli and Daman and Diu,IN-DH,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Dadra and Nagar Haveli and Daman and Diu,IN-DH,gw_units_overexploited,2024,3,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Dadra and Nagar Haveli and Daman and Diu,IN-DH,gw_units_total,2024,3,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Dadra and Nagar Haveli and Daman and Diu,IN-DH,pumpsets_energised,2024-03-31,2452,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Delhi,IN-DL,ag_elec_gwh,2023-24,38.99,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Delhi,IN-DL,ag_elec_share_pct,2023-24,0.12,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Delhi,IN-DL,ag_kwh_per_pumpset,2023-24,1272.22,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Delhi,IN-DL,gw_irrigation_extraction_bcm,2024,0.08,bcm,CGWB_DGWR2024,Annexure I col 10
+Delhi,IN-DL,gw_stage_extraction_pct,2024,100.77,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Delhi,IN-DL,gw_units_critical,2024,13,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Delhi,IN-DL,gw_units_overexploited,2024,14,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Delhi,IN-DL,gw_units_total,2024,34,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Delhi,IN-DL,pumpsets_energised,2024-03-31,30651,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Jammu and Kashmir,IN-JK,gw_irrigation_extraction_bcm,2024,0.13,bcm,CGWB_DGWR2024,Annexure I col 10
+Jammu and Kashmir,IN-JK,gw_stage_extraction_pct,2024,22.28,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Jammu and Kashmir,IN-JK,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Jammu and Kashmir,IN-JK,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Jammu and Kashmir,IN-JK,gw_units_total,2024,149,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Jammu and Kashmir,IN-JK,kusum_b_installed,2025-12-31,3867,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Jammu and Kashmir,IN-JK,kusum_b_installed_pct_of_sanctioned,2025-12-31,77.3,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Jammu and Kashmir,IN-JK,kusum_b_sanctioned,2025-12-31,5000,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Jammu and Kashmir,IN-JK,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Jammu and Kashmir,IN-JK,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Jammu and Kashmir,IN-JK,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Ladakh,IN-LA,gw_irrigation_extraction_bcm,2024,0.0,bcm,CGWB_DGWR2024,Annexure I col 10
+Ladakh,IN-LA,gw_stage_extraction_pct,2024,30.93,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Ladakh,IN-LA,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Ladakh,IN-LA,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Ladakh,IN-LA,gw_units_total,2024,18,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Ladakh,IN-LA,kusum_b_installed,2025-12-31,102,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Ladakh,IN-LA,kusum_b_installed_pct_of_sanctioned,2025-12-31,7.3,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Ladakh,IN-LA,kusum_b_sanctioned,2025-12-31,1400,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Ladakh,IN-LA,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Ladakh,IN-LA,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Ladakh,IN-LA,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Lakshadweep,IN-LD,ag_elec_gwh,2023-24,0.0,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5; CEA reports zero
+Lakshadweep,IN-LD,ag_elec_share_pct,2023-24,0.0,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6; CEA reports zero
+Lakshadweep,IN-LD,ag_kwh_per_pumpset,2023-24,0.0,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9; CEA reports zero
+Lakshadweep,IN-LD,gw_irrigation_extraction_bcm,2024,0.0,bcm,CGWB_DGWR2024,Annexure I col 10
+Lakshadweep,IN-LD,gw_stage_extraction_pct,2024,61.32,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Lakshadweep,IN-LD,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Lakshadweep,IN-LD,gw_units_overexploited,2024,0,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Lakshadweep,IN-LD,gw_units_total,2024,5,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Lakshadweep,IN-LD,pumpsets_energised,2024-03-31,0,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4; CEA reports zero
+Puducherry,IN-PY,ag_elec_gwh,2023-24,59.24,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+Puducherry,IN-PY,ag_elec_share_pct,2023-24,1.86,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+Puducherry,IN-PY,ag_kwh_per_pumpset,2023-24,8017.32,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+Puducherry,IN-PY,gw_irrigation_extraction_bcm,2024,0.07,bcm,CGWB_DGWR2024,Annexure I col 10
+Puducherry,IN-PY,gw_stage_extraction_pct,2024,75.91,%,CGWB_DGWR2024,all uses; Annexure I col 16
+Puducherry,IN-PY,gw_units_critical,2024,0,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+Puducherry,IN-PY,gw_units_overexploited,2024,1,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+Puducherry,IN-PY,gw_units_total,2024,8,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+Puducherry,IN-PY,kusum_b_installed,2025-12-31,0,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Puducherry,IN-PY,kusum_b_installed_pct_of_sanctioned,2025-12-31,0.0,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+Puducherry,IN-PY,kusum_b_sanctioned,2025-12-31,72,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Puducherry,IN-PY,kusum_c_sanctioned_fls,2025-12-31,0,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Puducherry,IN-PY,kusum_c_sanctioned_ips,2025-12-31,0,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+Puducherry,IN-PY,kusum_c_solarised,2025-12-31,0,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+Puducherry,IN-PY,mi_diesel_share_pct,2017-18,0.1,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+Puducherry,IN-PY,mi_gw_diesel_pumps,2017-18,2,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+Puducherry,IN-PY,mi_gw_electric_pumps,2017-18,3700,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+Puducherry,IN-PY,mi_gw_solar_pumps,2017-18,0,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+Puducherry,IN-PY,pumpsets_energised,2024-03-31,7389,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
+Jammu and Kashmir and Ladakh,IN-JK;IN-LA,ag_elec_gwh,2023-24,416.07,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5; CEA reports J&K and Ladakh together
+Jammu and Kashmir and Ladakh,IN-JK;IN-LA,ag_elec_share_pct,2023-24,3.92,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6; CEA reports J&K and Ladakh together
+Jammu and Kashmir and Ladakh,IN-JK;IN-LA,ag_kwh_per_pumpset,2023-24,18216.53,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9; CEA reports J&K and Ladakh together
+Jammu and Kashmir and Ladakh,IN-JK;IN-LA,mi_diesel_share_pct,2017-18,0.9,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B); J&K figure includes Ladakh (pre-2019 boundaries)
+Jammu and Kashmir and Ladakh,IN-JK;IN-LA,mi_gw_diesel_pumps,2017-18,93,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use; J&K figure includes Ladakh (pre-2019 boundaries)
+Jammu and Kashmir and Ladakh,IN-JK;IN-LA,mi_gw_electric_pumps,2017-18,10365,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use; J&K figure includes Ladakh (pre-2019 boundaries)
+Jammu and Kashmir and Ladakh,IN-JK;IN-LA,mi_gw_solar_pumps,2017-18,1,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use; J&K figure includes Ladakh (pre-2019 boundaries)
+Jammu and Kashmir and Ladakh,IN-JK;IN-LA,mi_sw_diesel_pumps,2017-18,0,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use; J&K figure includes Ladakh (pre-2019 boundaries)
+Jammu and Kashmir and Ladakh,IN-JK;IN-LA,mi_sw_electric_pumps,2017-18,95,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use; J&K figure includes Ladakh (pre-2019 boundaries)
+Jammu and Kashmir and Ladakh,IN-JK;IN-LA,pumpsets_energised,2024-03-31,22840,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4; CEA reports J&K and Ladakh together
+India,IN,ag_elec_gwh,2023-24,275484.96,GWh,CEA_GR2025,utility sales to agriculture; Table 11.3 col 5
+India,IN,ag_elec_share_pct,2023-24,17.88,%,CEA_GR2025,share of total electricity consumption in the state; Table 11.3 col 6
+India,IN,ag_kwh_per_pumpset,2023-24,9987.23,kWh per pumpset,CEA_GR2025,published by CEA as col 5 / col 4; Table 11.3 col 9
+India,IN,gw_irrigation_extraction_bcm,2024,213.29,bcm,CGWB_DGWR2024,Annexure I col 10
+India,IN,gw_stage_extraction_pct,2024,60.475,%,CGWB_DGWR2024,all uses; Annexure I col 16
+India,IN,gw_units_critical,2024,206,number,CGWB_DGWR2024,stage of extraction 90-100%; Annexure III(A)
+India,IN,gw_units_overexploited,2024,751,number,CGWB_DGWR2024,stage of extraction above 100%; Annexure III(A)
+India,IN,gw_units_total,2024,6746,number,CGWB_DGWR2024,assessment units (blocks/mandals/taluks); Annexure III(A)
+India,IN,kusum_b_installed,2025-12-31,975227,pumps,MNRE_AR2025_26,Component B standalone pumps installed; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+India,IN,kusum_b_installed_pct_of_sanctioned,2025-12-31,74.2,%,MNRE_AR2025_26,derived by tracker: installed / sanctioned
+India,IN,kusum_b_sanctioned,2025-12-31,1315190,pumps,MNRE_AR2025_26,Component B standalone pumps sanctioned (state allocation; no state targets exist); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+India,IN,kusum_c_sanctioned_fls,2025-12-31,3527492,pumps,MNRE_AR2025_26,Component C feeder level solarisation sanctioned (pumps on solarised feeders); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+India,IN,kusum_c_sanctioned_ips,2025-12-31,55392,pumps,MNRE_AR2025_26,Component C individual pump solarisation sanctioned; as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)
+India,IN,kusum_c_solarised,2025-12-31,1201552,pumps,MNRE_AR2025_26,"Component C total pumps solarised, IPS and FLS combined (no split published in this table); as on 31.12.2025; MNRE Annual Report 2025-26 Table 3.1 (pp 34-35)"
+India,IN,kusum_c_solarised_pct_of_sanctioned,2025-12-31,33.5,%,MNRE_AR2025_26,derived by tracker: solarised / (IPS + FLS sanctioned)
+India,IN,mi_diesel_share_pct,2017-18,22.6,%,MI6_VOL1,derived by tracker: diesel / (electric + diesel) across Tables VII(A) and VII(B)
+India,IN,mi_gw_diesel_pumps,2017-18,4811925,number,MI6_VOL1,groundwater schemes; Table VII(A) col 4; ref year 2017-18; schemes in use and temporarily not in use
+India,IN,mi_gw_electric_pumps,2017-18,16562225,number,MI6_VOL1,groundwater schemes; Table VII(A) col 3; ref year 2017-18; schemes in use and temporarily not in use
+India,IN,mi_gw_solar_pumps,2017-18,23720,number,MI6_VOL1,groundwater schemes; Table VII(A) col 6; ref year 2017-18; schemes in use and temporarily not in use
+India,IN,mi_sw_diesel_pumps,2017-18,150136,number,MI6_VOL1,surface lift schemes; Table VII(B) col 4; ref year 2017-18; schemes in use and temporarily not in use
+India,IN,mi_sw_electric_pumps,2017-18,414891,number,MI6_VOL1,surface lift schemes; Table VII(B) col 3; ref year 2017-18; schemes in use and temporarily not in use
+India,IN,pumpsets_energised,2024-03-31,27583714,number,CEA_GR2025,cumulative utility connections up to 31.03.2024; Table 11.3 col 4
