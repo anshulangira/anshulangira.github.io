@@ -1,0 +1,155 @@
+---
+layout: default
+nav: tracker
+title: "India Agricultural Electricity & Irrigation Tracker"
+description: "State-by-state data on farm electricity, irrigation pumps, PM-KUSUM solar pumps and groundwater stress in India, from published government sources."
+---
+<link rel="stylesheet" href="/tracker/tracker.css">
+<section class="page-head">
+  <div class="wrap" style="padding-top:60px; padding-bottom:48px;">
+    <div class="kicker">Tracker · v1 · updated 6 December 2026</div>
+    <h1 style="max-width:26ch;">India Agricultural Electricity &amp; Irrigation Tracker</h1>
+    <p class="lede">How much electricity Indian farms use, how many pumps there are and what powers them, how far PM-KUSUM solar pumps have reached, and how hard groundwater is being pumped &mdash; state by state, from published government sources, every number with its source and year.</p>
+  </div>
+</section>
+<div class="tk">
+<p id="tk-error" style="display:none; max-width:1180px; margin:20px auto; padding:0 48px; color:#9A3B1B;"></p>
+
+<section class="band">
+  <div class="wrap" style="padding-top:40px; padding-bottom:40px;">
+    <div class="stats">
+      <div class="stat"><div class="n" data-stat="elec">—</div><div class="l">electricity used by agriculture, <span data-stat="elec-share">—</span> of India&rsquo;s total</div><div class="s">CEA · 2023-24</div></div>
+      <div class="stat"><div class="n" data-stat="pumps">—</div><div class="l">irrigation pumpsets connected by utilities</div><div class="s">CEA · to 31 Mar 2024</div></div>
+      <div class="stat"><div class="n" data-stat="solar">—</div><div class="l">pumps installed or solarised under PM-KUSUM (B + C)</div><div class="s">MNRE · to 31 Dec 2025</div></div>
+      <div class="stat"><div class="n"><span data-stat="ox">—</span></div><div class="l">of <span data-stat="units">—</span> groundwater assessment units are over-exploited</div><div class="s">CGWB · 2024</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="explore">
+  <div class="wrap">
+    <div class="eyebrow">Explore</div>
+    <h2>Compare states on any indicator</h2>
+    <p class="sub">Pick an indicator. Hover a state for its value, rank and source; click it to open its full profile below. The grid is schematic &mdash; every state is the same size, so it shows position, not area or borders.</p>
+    <div class="controls">
+      <label class="ctl">Indicator<select id="ex-ind" aria-label="Indicator"></select></label>
+      <label class="chk"><input type="checkbox" id="ex-uts"> Include small UTs</label>
+      <div class="seg" id="ex-view" role="group" aria-label="View"><button data-v="chart" class="on" aria-pressed="true">Chart</button><button data-v="table" aria-pressed="false">Table</button></div>
+    </div>
+    <div class="explorer">
+      <div>
+        <div class="panel-title" id="ex-title"></div>
+        <div class="panel-meta" id="ex-meta"></div>
+        <div id="ex-map" class="chartbox"></div>
+        <div class="legend" id="ex-legend"></div>
+      </div>
+      <div>
+        <div class="panel-title">States ranked</div>
+        <div class="panel-meta">Highest first &middot; dashed line = India average (for rates and shares)</div>
+        <div id="ex-bars" class="chartbox"></div>
+        <div id="ex-table" class="tablewrap" style="display:none;"></div>
+      </div>
+    </div>
+    <div class="caveat" id="ex-caveat"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="eyebrow">Two patterns in the data</div>
+    <div class="twocol">
+      <div>
+        <h2 style="font-size:26px;">Where groundwater is mined, farm power is heavy</h2>
+        <p class="sub" style="margin-bottom:16px;">Each dot is a state. Punjab, Rajasthan and Haryana pump more groundwater than is recharged each year and together use a fifth of India&rsquo;s farm electricity. Pricing farm power there is water policy.</p>
+        <div id="sc-chart" class="chartbox"></div>
+        <div class="legend"><span><span class="sw dot" style="background:#C27A1E"></span>Extraction above recharge</span><span><span class="sw dot" style="background:#1F7A4D"></span>Below recharge</span></div>
+        <p class="srcline">Sources: CGWB_DGWR2024 (stage of extraction, 2024); CEA_GR2025 (agricultural consumption, 2023-24). Small UTs excluded; J&amp;K and Ladakh excluded because CEA reports them combined.</p>
+      </div>
+      <div>
+        <h2 style="font-size:26px;">Off-grid solar pumps have not gone where the diesel is</h2>
+        <p class="sub" style="margin-bottom:16px;">Diesel irrigation pumps (2017-18) against standalone solar pumps installed under PM-KUSUM Component B (to Dec 2025). Uttar Pradesh and Bihar held three-quarters of India&rsquo;s diesel pumps; Maharashtra has half of the solar pumps.</p>
+        <div id="ds-chart" class="chartbox"></div>
+        <div class="legend"><span><span class="sw" style="background:#C27A1E"></span>Diesel pumps, 2017-18</span><span><span class="sw" style="background:#1F7A4D"></span>PM-KUSUM B solar pumps installed, Dec 2025</span></div>
+        <p class="srcline">Sources: MI6_VOL1 (groundwater + surface lift diesel pumps); MNRE_AR2025_26. Different years: the census is the latest national count of diesel pumps. Top 12 states shown.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="profile">
+  <div class="wrap">
+    <div class="profile-head">
+      <div><div class="eyebrow">State profile</div><h2 id="pf-name">—</h2></div>
+      <label class="ctl">Choose a state or UT<select id="pf-select" aria-label="State"></select></label>
+    </div>
+    <div id="pf-table"></div>
+    <p class="srcline">Rank is among all states and UTs with data (1 = highest). Different indicators come from different years; see the methodology.</p>
+  </div>
+</section>
+
+<section class="band" id="findings">
+  <div class="wrap">
+    <div class="eyebrow">Findings</div>
+    <h2>What the data shows</h2>
+    <p class="sub">Each finding names its numbers and sources. Read them with the caveats &mdash; the sources cover different years.</p>
+    <div class="findings"><div class="finding"><div class="k">Finding 01</div><h3>Solar pumps for off-grid farms have gone where diesel is rarest</h3><p>PM-KUSUM Component B pays for standalone solar pumps. It is the part of the scheme most directly aimed at farms that pump with diesel. The installations do not follow the diesel.</p>
+<ul>
+<li>Uttar Pradesh and Bihar had 37.1 lakh diesel irrigation pumps in 2017-18. That was 74.9% of India's 49.6 lakh (MI6_VOL1, Tables VII(A) and VII(B)).</li>
+<li>By 31 December 2025 the two states together had 66,568 Component B pumps installed, 6.8% of the national 9.75 lakh. All 66,568 were in Uttar Pradesh. Bihar had no Component B pumps sanctioned at all (MNRE_AR2025_26).</li>
+<li>Maharashtra had 4,83,616 Component B pumps installed, 49.6% of the national total. In 2017-18 it had 51,832 diesel pumps, 1.0% of India's stock.</li>
+</ul>
+<p class="cav">Caveat: the diesel count is from 2017-18 and will have changed. Component B also serves farms that have no grid connection, not only diesel users. These data show where the pumps went, not why.</p></div><div class="finding"><div class="k">Finding 02</div><h3>Farm electricity is concentrated in a handful of states</h3><ul>
+<li>In 2023-24 utilities supplied 2,75,485 GWh to agriculture, 17.88% of all electricity consumed (CEA_GR2025, Table 11.3).</li>
+<li>Five states (Maharashtra, Rajasthan, Karnataka, Madhya Pradesh and Telangana) account for 58.8% of that. The top ten account for 90.2%.</li>
+<li>Four states send more than a third of their electricity to farms: Rajasthan 36.45%, Madhya Pradesh 35.77%, Karnataka 35.04% and Telangana 33.85%.</li>
+</ul>
+<p>In these four states, any change to farm supply or pricing moves a third of the utility's sales.</p></div><div class="finding"><div class="k">Finding 03</div><h3>The three states mining groundwater use a fifth of India&#x27;s farm electricity</h3><ul>
+<li>Punjab (156.87%), Rajasthan (149.86%) and Haryana (135.96%) extract more groundwater than is replenished each year. They are the only large states above 100% (CGWB_DGWR2024, Annexure I). Delhi and Dadra and Nagar Haveli and Daman and Diu are also above 100%, but their farm loads are small.</li>
+<li>Together the three states used 56,363 GWh of farm electricity in 2023-24, 20.5% of the national total (CEA_GR2025).</li>
+<li>They contain 417 of India's 751 over-exploited assessment units (55.5%). In Punjab 115 of 153 units are over-exploited (CGWB_DGWR2024, Annexure III(A)).</li>
+</ul>
+<p>Here, how power is priced and supplied to farms is also groundwater policy.</p></div><div class="finding"><div class="k">Finding 04</div><h3>Grid pump solarisation is mostly feeders, mostly sanctioned and mostly Maharashtra</h3><ul>
+<li>Component C had 35.83 lakh grid-connected pumps sanctioned for solarisation by 31 December 2025. Of these, 98.5% were under feeder level solarisation and 1.5% were individual pump solarisation (MNRE_AR2025_26).</li>
+<li>12.02 lakh pumps had been solarised, 33.5% of the sanctioned number. Maharashtra alone accounts for 7,11,492, or 59.2%.</li>
+<li>Karnataka had 7.79 lakh pumps sanctioned under feeder solarisation and 65,476 solarised. Telangana had 20,000 Component B pumps and 28,000 individual solarisations sanctioned, with none installed.</li>
+<li>All Component B and C installations together come to 21.77 lakh. That equals 7.9% of the 2.76 crore pumpsets energised by 31 March 2024 (CEA_GR2025). The two dates differ by 21 months, so this is an order of magnitude, not a coverage rate.</li>
+</ul></div><div class="finding"><div class="k">Finding 05</div><h3>Two official pump counts disagree by 1.1 crore</h3><ul>
+<li>CEA counts 2.76 crore irrigation pumpsets energised by utilities up to 31 March 2024 (CEA_GR2025).</li>
+<li>The 6th Minor Irrigation Census counted 1.70 crore electric pumps on minor irrigation schemes in 2017-18 (MI6_VOL1).</li>
+<li>The gap differs sharply by state. CEA's count is 7.5 times the census count in Kerala, 3.6 times in Bihar and 3.3 times in Haryana, against 1.6 times nationally.</li>
+</ul>
+<p>Part of the gap is six years of new connections. Part is definition: CEA's figure is a cumulative register of connections, and the census counts schemes in use or temporarily idle. Some of the gap is likely dormant connections still on the books. Any subsidy or solarisation plan built on "number of farm connections" inherits this uncertainty.</p></div><div class="finding"><div class="k">Finding 06</div><h3>Reported electricity per pump varies too much to be a physical measurement</h3><ul>
+<li>CEA's own ratio of farm consumption to energised pumpsets runs from 811 kWh a year in Kerala to 18,221 kWh in Rajasthan, against a national 9,987 kWh (CEA_GR2025).</li>
+<li>Neighbouring states with similar farming differ widely. Bihar reports 13,275 kWh per pumpset and West Bengal 4,144 kWh.</li>
+</ul>
+<p>Where farm connections are unmetered, utilities estimate consumption from assumed loads and hours, so these figures partly reflect each utility's estimation method. Treat state farm electricity numbers as estimates with wide and state-specific error. State-wise metering data is a v2 addition (see <a href="/tracker/methodology.html">methodology &amp; gaps</a>).</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="data">
+  <div class="wrap">
+    <div class="twocol">
+      <div>
+        <div class="eyebrow">Data</div>
+        <h2>Download, check, reuse</h2>
+        <p class="sub">Every value is reproduced as published, with its source table and year. Nothing is modelled or filled in. Free to reuse with attribution.</p>
+        <div class="dl">
+          <a class="btn solid" href="/tracker/data/data.csv" download>data.csv</a>
+          <a class="btn" href="/tracker/data/indicators.csv" download>indicators.csv</a>
+          <a class="btn" href="/tracker/data/sources.csv" download>sources.csv</a>
+          <a class="btn" href="/tracker/methodology.html">Methodology &amp; gaps &rarr;</a>
+        </div>
+        <div class="cite">Angira, A. (2026). <i>India Agricultural Electricity and Irrigation Tracker</i>, v1. https://anshulangira.github.io/tracker/</div>
+      </div>
+      <div>
+        <div class="eyebrow">Sources</div>
+        <ul style="font-size:13.5px; line-height:1.65; color:#4a565c; padding-left:18px; margin:0;"><li><b>CEA_GR2025</b> — All India Electricity Statistics: General Review 2025 (data for 2023-24); Table 11.3 All India Irrigation Pumpsets/Tubewells Energised State-wise 31.03.2024 (PDF p.166). Central Electricity Authority, Ministry of Power, 2025 edition (released Jan 2026). <a href="https://cea.nic.in/general/?lang=en" target="_blank" rel="noopener">Link</a> (accessed 2026-12-05)</li><li><b>MI6_VOL1</b> — All India Report of 6th Census of Minor Irrigation Schemes, Volume 1 (reference year 2017-18); Table VII(A) and Table VII(B) schemes by source of energy (PDF pp.121-124). Ministry of Jal Shakti, Department of Water Resources, RD &amp; GR, 2023. <a href="https://jalshakti-dowr.gov.in/document/all-india-report-of-6th-census-of-minor-irrigation-schemes-volume-1/" target="_blank" rel="noopener">Link</a> (accessed 2026-12-05)</li><li><b>CGWB_DGWR2024</b> — National Compilation on Dynamic Ground Water Resources of India, 2024; Annexure I state-wise resources (PDF p.165) and Annexure III(A) categorisation of assessment units (PDF p.209). Central Ground Water Board, Ministry of Jal Shakti, 2024. <a href="https://cgwb.gov.in" target="_blank" rel="noopener">Link</a> (accessed 2026-12-05)</li><li><b>MNRE_AR2025_26</b> — Ministry of New and Renewable Energy Annual Report 2025-26; Table 3.1 State-wise Sanctioned Capacities under the Components of PM KUSUM Scheme, as on 31.12.2025 (pp.34-35). Ministry of New and Renewable Energy, 2026. <a href="https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2026/07/20260723515585394.pdf" target="_blank" rel="noopener">Link</a> (accessed 2026-12-05)</li><li><b>LS_AU1613_2026</b> — Lok Sabha Unstarred Question No. 1613 (answered 29.07.2026), Annexure I: component-wise and year-wise PM-KUSUM progress by state, as on 30.06.2026. Cross-check only; not used in data.csv. Ministry of New and Renewable Energy (Lok Sabha), 2026. <a href="https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1613_pL4wQI.pdf" target="_blank" rel="noopener">Link</a> (accessed 2026-12-05)</li></ul>
+        <div class="eyebrow" style="margin-top:28px;">Change log</div>
+        <p style="font-size:13.5px; color:#4a565c; margin:0;"><b>v1</b> &mdash; 6 December 2026. First release: 22 indicators across CEA, Minor Irrigation Census, MNRE and CGWB.</p>
+        <p style="font-size:13.5px; color:#4a565c; margin:10px 0 0;">Found an error? <a href="mailto:anshulangira2@gmail.com?subject=Tracker%20correction" style="color:#1F7A4D;">Tell me</a> and I&rsquo;ll fix it publicly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+<script src="/tracker/tracker.js" data-base="/tracker/"></script>

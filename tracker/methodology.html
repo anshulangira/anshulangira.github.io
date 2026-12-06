@@ -1,0 +1,119 @@
+---
+layout: default
+nav: tracker
+title: "Methodology — India Agricultural Electricity & Irrigation Tracker"
+description: "Sources, definitions, known data problems and gaps for the India Agricultural Electricity and Irrigation Tracker."
+---
+<link rel="stylesheet" href="/tracker/tracker.css">
+<section class="page-head">
+  <div class="wrap" style="padding-top:60px; padding-bottom:48px;">
+    <div class="kicker">Tracker · v1 · updated 6 December 2026</div>
+    <h1 style="max-width:26ch;">Methodology &amp; gaps</h1>
+    <p class="lede">How the tracker&rsquo;s numbers were chosen, what they mean, and where they are weak. <a href="/tracker/" style="color:#1F7A4D;">&larr; Back to the tracker</a></p>
+  </div>
+</section>
+<div class="tk"><section class="band"><div class="wrap"><div class="prose-md">
+<h2>What the tracker is</h2>
+<p>A state-by-state view of farm electricity use, irrigation pumps, PM-KUSUM solar pumps and groundwater stress. Every value comes from a published government source and carries a source ID. Nothing is modelled or filled in. A few ratios are derived from published values and labelled "derived by tracker" in the note column.</p>
+<h2>Indicators and why they matter</h2>
+<p><strong>Agricultural electricity consumption (GWh) and its share of state consumption (%).</strong> Source: CEA General Review 2025, Table 11.3, for 2023-24. Farm power is often free or far below cost, so this number shapes subsidy bills. The share shows how exposed a utility is to farm supply decisions.</p>
+<p><strong>Energised pumpsets.</strong> Source: CEA General Review 2025, Table 11.3, cumulative to 31 March 2024. This is the utilities' register of farm connections and the base for any solarisation programme.</p>
+<p><strong>Electric, diesel and solar pumps on minor irrigation schemes.</strong> Source: 6th Minor Irrigation Census, Volume 1, Tables VII(A) and VII(B), reference year 2017-18. A field census of wells and lift schemes by source of energy, and the only national state-wise count of diesel irrigation pumps.</p>
+<p><strong>PM-KUSUM Components B and C.</strong> Source: MNRE Annual Report 2025-26, Table 3.1, as on 31 December 2025. Component B is standalone solar pumps. Component C solarises existing grid pumps, either one by one (individual pump solarisation, IPS) or by solarising the agricultural feeder that supplies them (feeder level solarisation, FLS). PM-KUSUM has no state targets: MNRE allocates quantities against state demand. The tracker reports the sanctioned quantity as the closest published proxy for a target and labels it as such.</p>
+<p><strong>Stage of groundwater extraction and stressed assessment units.</strong> Source: CGWB National Compilation on Dynamic Ground Water Resources of India 2024, Annexures I and III(A). Stage of extraction is extraction for all uses over the extractable resource; above 100% the aquifer is being drawn down. Over-exploited units are above 100% and critical units between 90% and 100%. Where groundwater is the main source, farm electricity and depletion are two sides of the same activity.</p>
+<h2>How values were picked</h2>
+<ol>
+<li><strong>Latest edition the tracker could open.</strong> Where a newer edition exists but could not be opened (CGWB 2025, 7th Minor Irrigation Census), the older one is used and the newer one is listed in <code>gaps.md</code>.</li>
+<li><strong>One table per indicator</strong>, so states are comparable with each other. The <code>year</code> field records a financial year (for example 2023-24), an assessment year (2024) or an "as on" date (2025-12-31).</li>
+<li><strong>Values reproduced as printed.</strong> Known oddities are left in and flagged in the note column or <code>gaps.md</code>.</li>
+<li><strong>Every table checked against its own totals.</strong> State values were summed and compared with the table's printed total row. All tables matched, except that CEA's state pumpset rows sum to 4 fewer than its All India figure. The PM-KUSUM table was extracted from the report PDF by automated text extraction, not typed by hand. Its five columns each sum exactly to the printed totals.</li>
+<li><strong>Geography.</strong> States and UTs use ISO 3166-2:IN codes. CEA reports Jammu and Kashmir together with Ladakh (code <code>IN-JK;IN-LA</code>). The 2017-18 census predates the 2019 reorganisation, so its Jammu and Kashmir figure includes Ladakh. Dadra and Nagar Haveli and Daman and Diu is reported as one UT. National totals are given as <code>India</code> (<code>IN</code>) using each source's own total row.</li>
+</ol>
+<h2>Known data problems</h2>
+<p><strong>Farm electricity is largely an estimate.</strong> Where farm connections are unmetered, the utility does not measure consumption. It estimates it, typically from connected load and assumed hours of supply. State subsidy payments are often linked to these estimates, so their accuracy matters beyond statistics. The tracker reports CEA's figures but shows CEA's own consumption per pumpset next to them. Across states with a meaningful pumpset base this ranges from 811 to 18,221 kWh a year. A range that wide is hard to explain by cropping and climate alone.</p>
+<p><strong>Two pump counts that do not agree.</strong> CEA's register (2.76 crore, March 2024) and the census count of electric pumps (1.70 crore, 2017-18) differ by time, by definition and probably by dormant connections. The tracker keeps both and does not reconcile them.</p>
+<p><strong>Year mismatch.</strong> The newest data for each topic falls in a different year: electricity for 2023-24, pumps for 2017-18, groundwater for 2024 and solar pumps as on December 2025. Any ratio across sources should be read as indicative only.</p>
+<p><strong>Scheme data is self-reported.</strong> PM-KUSUM progress is reported by state agencies to MNRE and is not field-verified.</p>
+<p><strong>State averages hide local stress.</strong> A state stage of extraction near 50% can coexist with dozens of over-exploited blocks, which is why unit counts sit next to it. Per-pumpset figures for north-eastern states with tiny pumpset bases are flagged as not meaningful.</p>
+<h2>Update plan</h2>
+<ul>
+<li><strong>Annually, after each CEA General Review</strong> (usually released around January): refresh the electricity and pumpset indicators.</li>
+<li><strong>Annually, after each CGWB national compilation</strong> (usually released in December): refresh the groundwater indicators. The first update will move to the 2025 edition.</li>
+<li><strong>Twice a year for PM-KUSUM</strong>, from the latest MNRE table or parliamentary answer with sanctioned and installed numbers by state and component.</li>
+<li><strong>Once, when its national tables are available:</strong> replace the 6th Minor Irrigation Census with the 7th (reference year 2023-24).</li>
+<li><strong>v2 additions</strong> (tariffs, subsidy per unit, metering share) are listed in <code>gaps.md</code>.</li>
+</ul>
+<p>Each release adds new rows with their own year rather than overwriting, so the tracker builds a time series.</p>
+<h2>Indicator definitions</h2>
+<table><thead><tr><th>Indicator</th><th>Unit</th><th>Definition</th><th>Caveats</th></tr></thead><tbody><tr><td><b>Agricultural electricity consumption</b><br><code>ag_elec_gwh</code></td><td>GWh</td><td>Electricity sold by utilities to the agriculture category in the state during the financial year</td><td>Mostly unmetered in many states, so this is largely a utility estimate, not a meter reading. Excludes diesel and off-grid solar pumping. J&amp;K and Ladakh reported together.</td></tr><tr><td><b>Agriculture share of state electricity consumption</b><br><code>ag_elec_share_pct</code></td><td>%</td><td>Agricultural consumption as a percentage of total electricity consumption in the state, as published by CEA</td><td>Inherits the estimation problem of ag_elec_gwh. A high share can reflect a large farm load or a small non-farm load.</td></tr><tr><td><b>Energised pumpsets (utility connections)</b><br><code>pumpsets_energised</code></td><td>number</td><td>Cumulative number of irrigation pumpsets and tubewells energised by utilities up to 31 March 2024</td><td>A cumulative connection register. It can include connections that are dormant, surrendered or no longer pumping. Not the same as pumps in use. The CEA state rows sum to 4 fewer than its own All India total.</td></tr><tr><td><b>Agricultural consumption per energised pumpset</b><br><code>ag_kwh_per_pumpset</code></td><td>kWh per pumpset</td><td>CEA published ratio of agricultural consumption to energised pumpsets</td><td>Both numerator and denominator are weak; treat as a data quality signal, not an efficiency measure. Not meaningful where the pumpset base is tiny (flagged in note).</td></tr><tr><td><b>Electric pumps on groundwater schemes</b><br><code>mi_gw_electric_pumps</code></td><td>number</td><td>Minor irrigation groundwater schemes (dugwells and tubewells) using an electric pump, in use or temporarily not in use</td><td>Reference year 2017-18. J&amp;K includes Ladakh. Field census count of schemes, not utility connections.</td></tr><tr><td><b>Diesel pumps on groundwater schemes</b><br><code>mi_gw_diesel_pumps</code></td><td>number</td><td>Minor irrigation groundwater schemes using a diesel pump</td><td>Reference year 2017-18; predates PM-KUSUM installations.</td></tr><tr><td><b>Solar pumps on groundwater schemes</b><br><code>mi_gw_solar_pumps</code></td><td>number</td><td>Minor irrigation groundwater schemes using a solar pump</td><td>Reference year 2017-18; a pre-KUSUM baseline.</td></tr><tr><td><b>Electric pumps on surface lift schemes</b><br><code>mi_sw_electric_pumps</code></td><td>number</td><td>Minor irrigation surface lift schemes using an electric pump</td><td>Reference year 2017-18. Excludes major and medium lift irrigation projects.</td></tr><tr><td><b>Diesel pumps on surface lift schemes</b><br><code>mi_sw_diesel_pumps</code></td><td>number</td><td>Minor irrigation surface lift schemes using a diesel pump</td><td>Reference year 2017-18. Gujarat shows 17,125 diesel and 16 electric surface lift pumps; reproduced as published.</td></tr><tr><td><b>Diesel share of motorised minor irrigation pumps</b><br><code>mi_diesel_share_pct</code></td><td>%</td><td>Diesel pumps divided by electric plus diesel pumps, groundwater and surface lift combined</td><td>Derived by the tracker. Only shown where electric plus diesel is at least 1,000. Reference year 2017-18.</td></tr><tr><td><b>PM-KUSUM Component B pumps sanctioned</b><br><code>kusum_b_sanctioned</code></td><td>pumps</td><td>Standalone off-grid solar pumps sanctioned to the state</td><td>PM-KUSUM has no state targets; MNRE allocates quantities on state demand. Sanctioned quantity is the closest published proxy for a target.</td></tr><tr><td><b>PM-KUSUM Component B pumps installed</b><br><code>kusum_b_installed</code></td><td>pumps</td><td>Standalone off-grid solar pumps installed, cumulative</td><td>As reported by State Implementing Agencies to MNRE.</td></tr><tr><td><b>Component B completion rate</b><br><code>kusum_b_installed_pct_of_sanctioned</code></td><td>%</td><td>Installed divided by sanctioned</td><td>Derived by the tracker.</td></tr><tr><td><b>PM-KUSUM Component C sanctioned: individual pump solarisation</b><br><code>kusum_c_sanctioned_ips</code></td><td>pumps</td><td>Grid-connected pumps sanctioned for solarisation one by one</td><td>See kusum_b_sanctioned on targets.</td></tr><tr><td><b>PM-KUSUM Component C sanctioned: feeder level solarisation</b><br><code>kusum_c_sanctioned_fls</code></td><td>pumps</td><td>Grid-connected pumps sanctioned for supply from solarised agricultural feeders</td><td>Counts pumps on feeders, not plants; the pump itself is unchanged.</td></tr><tr><td><b>PM-KUSUM Component C pumps solarised</b><br><code>kusum_c_solarised</code></td><td>pumps</td><td>Grid-connected pumps solarised, IPS and FLS combined</td><td>The source table does not split solarised pumps by IPS and FLS.</td></tr><tr><td><b>Component C completion rate</b><br><code>kusum_c_solarised_pct_of_sanctioned</code></td><td>%</td><td>Solarised divided by IPS plus FLS sanctioned</td><td>Derived by the tracker.</td></tr><tr><td><b>Stage of groundwater extraction</b><br><code>gw_stage_extraction_pct</code></td><td>%</td><td>Annual groundwater extraction for all uses divided by annual extractable groundwater resource</td><td>State average hides block-level stress. Above 100% means more is pumped than is replenished. 2025 edition exists; see gaps.md.</td></tr><tr><td><b>Groundwater extraction for irrigation</b><br><code>gw_irrigation_extraction_bcm</code></td><td>bcm</td><td>Annual groundwater extraction for irrigation</td><td>Estimated by CGWB and states, largely from well counts and unit drafts.</td></tr><tr><td><b>Assessment units</b><br><code>gw_units_total</code></td><td>number</td><td>Number of groundwater assessment units (blocks, mandals, taluks or other units) assessed</td><td>Unit type differs by state, so counts are not comparable in area across states.</td></tr><tr><td><b>Over-exploited assessment units</b><br><code>gw_units_overexploited</code></td><td>number</td><td>Units where stage of extraction exceeds 100%</td><td>Excludes saline units.</td></tr><tr><td><b>Critical assessment units</b><br><code>gw_units_critical</code></td><td>number</td><td>Units where stage of extraction is between 90% and 100%</td><td>Excludes saline units.</td></tr></tbody></table>
+<h2>Gaps and what v2 adds</h2>
+<h2>Sources that exist but were not used in v1</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Status</th>
+<th>What is needed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CGWB Dynamic Ground Water Resources of India, <strong>2025</strong> edition</td>
+<td>Released 30 Dec 2025 (national stage of extraction 60.63%, 6,762 units). Could not be downloaded from this workspace. v1 uses the 2024 edition.</td>
+<td>The 2025 PDF (cgwb.gov.in). Swapping editions is mechanical: same Annexure I and III(A) layout.</td>
+</tr>
+<tr>
+<td><strong>7th Minor Irrigation Census</strong> (reference year 2023-24)</td>
+<td>The Ministry of Jal Shakti census page says the data is published (report, dashboard and unit-level data on data.gov.in). Only the state-wise Volume II Part 1, covering five states, was available locally. v1 uses the 6th Census (2017-18).</td>
+<td>The All India volume with the source-of-energy tables, or the unit-level data to aggregate.</td>
+</tr>
+<tr>
+<td><strong>CEA Electricity Tariff and Duty and Average Rates of Electricity Supply in India</strong>, March 2026</td>
+<td>The site refused the fetch.</td>
+<td>The PDF. This would give an effective agricultural rate at standard loads (2, 3 and 5 HP) for each utility, and the list of states where farm power is free.</td>
+</tr>
+<tr>
+<td><strong>PFC Report on Performance of Power Utilities</strong>, FY2024-25</td>
+<td>Not opened.</td>
+<td>For subsidy booked and received by utility.</td>
+</tr>
+<tr>
+<td>PM-KUSUM data <strong>after 31 Dec 2025</strong></td>
+<td>Lok Sabha Q1613 (29.07.2026) gives installations by year and state up to 30.06.2026. It starts in FY2020-21 and gives no sanctioned numbers, so it is not comparable with the cumulative table used.</td>
+<td>A state table of cumulative sanctioned and installed numbers by component, from MNRE or a later parliamentary answer.</td>
+</tr>
+</tbody>
+</table>
+<h2>Indicator 5 (tariff and subsidy per unit): moved to v2</h2>
+<p>The tariff indicator was not consistently available from a source the tracker could open, so v1 does not include it. v2 should add three fields:
+- Effective agricultural tariff at 5 HP (1,000 units a month), from the CEA tariff book. For states with several discoms, use the state-owned discom with the largest farm load and record the choice in the note column.
+- A flag for whether farm power is free in the state, from the same book.
+- Subsidy per unit of farm sales, from PFC utility accounts and state tariff orders. This needs a documented rule for matching utility subsidy to the farm category, since many utilities do not book subsidy by category.</p>
+<h2>States and UTs with missing data</h2>
+<ul>
+<li><strong>Sikkim and Lakshadweep:</strong> CEA reports zero farm consumption and zero pumpsets. Neither appears in the census energy tables or the PM-KUSUM table. Groundwater only.</li>
+<li><strong>Delhi, Chandigarh and Dadra and Nagar Haveli and Daman and Diu:</strong> not in the PM-KUSUM table. Delhi and Dadra and Nagar Haveli and Daman and Diu are also absent from the census energy tables.</li>
+<li><strong>Jammu and Kashmir and Ladakh:</strong> CEA reports them together and the 2017-18 census predates their separation. Only CGWB and PM-KUSUM give them separately. There is no clean split for electricity.</li>
+<li><strong>Arunachal Pradesh, Manipur, Meghalaya, Mizoram and Nagaland:</strong> CEA shows between 17 and 194 energised pumpsets. Per-pumpset figures are flagged as not meaningful.</li>
+</ul>
+<h2>Oddities in the published data, kept as printed</h2>
+<ul>
+<li>CEA Table 11.3: state pumpset rows sum to 27,583,710 against a printed All India total of 27,583,714.</li>
+<li>6th Census, Gujarat: 40,611 wind mills on groundwater schemes, plus 17,125 diesel and 16 electric pumps on surface lift schemes. These look like column shifts in the source.</li>
+<li>6th Census, Haryana: 2.06 lakh electric groundwater pumps, against 6.77 lakh energised connections in CEA's register. That is the widest gap of any large state except Kerala and Bihar.</li>
+<li>PM-KUSUM, Gujarat: Component C solarised is printed as a round 2,25,000.</li>
+<li>CGWB Annexure I: state irrigation extraction sums to 213.32 bcm against a printed total of 213.29 bcm (rounding, as the report itself notes).</li>
+</ul>
+<h2>What v2 should add</h2>
+<ol>
+<li><strong>Tariff and subsidy</strong> (above).</li>
+<li><strong>Metering share</strong> of agricultural consumers and feeders by state, from CEA's report on metering of feeders, distribution transformers and consumers. This is the most direct measure of how reliable each state's farm electricity figure is.</li>
+<li><strong>Time series.</strong> CEA General Review editions back to 2015-16 for farm consumption and pumpsets, and CGWB editions for 2017, 2020, 2022, 2023 and 2024. That would show whether farm electricity growth and groundwater stress move together.</li>
+<li><strong>Hours and quality of farm supply</strong>, where states publish them (for example, daytime supply commitments in tariff orders).</li>
+<li><strong>PM-KUSUM phase 2</strong> and state solar pump schemes, as separate indicators.</li>
+<li><strong>District view</strong> for groundwater, from Annexure II and III(B) of the CGWB compilation, to show stress hidden by state averages.</li>
+<li><strong>Diesel use in agriculture.</strong> There is no reliable state-wise series. v2 should document this as a known blind spot rather than fill it.</li>
+</ol>
+<h2>Sources</h2>
+<ul><li><b>CEA_GR2025</b> — All India Electricity Statistics: General Review 2025 (data for 2023-24); Table 11.3 All India Irrigation Pumpsets/Tubewells Energised State-wise 31.03.2024 (PDF p.166). Central Electricity Authority, Ministry of Power, 2025 edition (released Jan 2026). <a href="https://cea.nic.in/general/?lang=en" target="_blank" rel="noopener">Link</a> (accessed 2026-12-05)</li><li><b>MI6_VOL1</b> — All India Report of 6th Census of Minor Irrigation Schemes, Volume 1 (reference year 2017-18); Table VII(A) and Table VII(B) schemes by source of energy (PDF pp.121-124). Ministry of Jal Shakti, Department of Water Resources, RD &amp; GR, 2023. <a href="https://jalshakti-dowr.gov.in/document/all-india-report-of-6th-census-of-minor-irrigation-schemes-volume-1/" target="_blank" rel="noopener">Link</a> (accessed 2026-12-05)</li><li><b>CGWB_DGWR2024</b> — National Compilation on Dynamic Ground Water Resources of India, 2024; Annexure I state-wise resources (PDF p.165) and Annexure III(A) categorisation of assessment units (PDF p.209). Central Ground Water Board, Ministry of Jal Shakti, 2024. <a href="https://cgwb.gov.in" target="_blank" rel="noopener">Link</a> (accessed 2026-12-05)</li><li><b>MNRE_AR2025_26</b> — Ministry of New and Renewable Energy Annual Report 2025-26; Table 3.1 State-wise Sanctioned Capacities under the Components of PM KUSUM Scheme, as on 31.12.2025 (pp.34-35). Ministry of New and Renewable Energy, 2026. <a href="https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2026/07/20260723515585394.pdf" target="_blank" rel="noopener">Link</a> (accessed 2026-12-05)</li><li><b>LS_AU1613_2026</b> — Lok Sabha Unstarred Question No. 1613 (answered 29.07.2026), Annexure I: component-wise and year-wise PM-KUSUM progress by state, as on 30.06.2026. Cross-check only; not used in data.csv. Ministry of New and Renewable Energy (Lok Sabha), 2026. <a href="https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1613_pL4wQI.pdf" target="_blank" rel="noopener">Link</a> (accessed 2026-12-05)</li></ul>
+</div></div></section></div>

@@ -1,0 +1,96 @@
+/* India Agricultural Electricity & Irrigation Tracker */
+.tk{--surface:#FAF8F1;--ink:#1A1C1A;--ink2:#4a565c;--muted:#6b7177;--faint:#9a9382;--rule:#C9C3B0;--green:#1F7A4D;--amber:#C27A1E;--nodata:#EDE7D7}
+.tk section.band{background:var(--surface);border-top:1px solid #1A1C1A}
+.tk section.band.alt{background:#F3F0E6}
+.tk .wrap{max-width:1180px;margin:0 auto;padding:56px 48px}
+.tk h2{font-family:'Barlow Condensed',sans-serif;font-weight:500;font-size:32px;line-height:1.15;margin:0 0 8px;color:var(--ink)}
+.tk .sub{font-size:15px;line-height:1.65;color:var(--ink2);max-width:72ch;margin:0 0 26px}
+.tk .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:10px}
+.tk .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.tk .stat{padding:22px 22px 22px 0}
+.tk .stat+.stat{padding-left:22px;border-left:1px solid var(--rule)}
+.tk .stat .n{font-family:'Barlow Condensed',sans-serif;font-size:38px;line-height:1.05;color:var(--ink)}
+.tk .stat .l{font-size:13.5px;line-height:1.5;color:var(--ink2);margin-top:8px}
+.tk .stat .s{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--faint);margin-top:6px}
+/* controls */
+.tk .controls{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:flex-end;margin-bottom:22px}
+.tk label.ctl{max-width:100%;display:flex;flex-direction:column;gap:6px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#56636a}
+.tk select{font-family:'Work Sans',sans-serif;font-size:15px;color:var(--ink);background:#fff;border:1px solid #C9C3B0;border-radius:2px;padding:9px 34px 9px 12px;min-width:240px;max-width:100%;appearance:none;background-image:linear-gradient(45deg,transparent 50%,#56636a 50%),linear-gradient(135deg,#56636a 50%,transparent 50%);background-position:calc(100% - 17px) 18px,calc(100% - 12px) 18px;background-size:5px 5px;background-repeat:no-repeat}
+.tk select:focus,.tk button:focus-visible{outline:2px solid var(--amber);outline-offset:1px}
+.tk .chk{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--ink2);padding-bottom:9px;cursor:pointer}
+.tk .chk input{accent-color:var(--green);width:16px;height:16px}
+.tk .seg{display:inline-flex;border:1px solid #C9C3B0;border-radius:2px;overflow:hidden;margin-bottom:1px}
+.tk .seg button{font-family:'IBM Plex Mono',monospace;font-size:12px;padding:9px 14px;border:0;background:#fff;color:#56636a;cursor:pointer}
+.tk .seg button+button{border-left:1px solid #C9C3B0}
+.tk .seg button.on{background:var(--ink);color:#F3F0E6}
+/* explorer layout */
+.tk .explorer{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:40px;align-items:start}
+.tk .panel-title{font-family:'Barlow Condensed',sans-serif;font-size:21px;color:var(--ink);margin:0 0 4px}
+.tk .panel-meta{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--muted);margin-bottom:14px}
+.tk .legend{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:12.5px;color:var(--ink2);margin-top:12px}
+.tk .legend .sw{display:inline-block;width:14px;height:14px;border-radius:2px;vertical-align:-2px;margin-right:6px}
+.tk .legend .sw.dot{border-radius:50%;width:10px;height:10px;vertical-align:0}
+.tk .caveat{margin-top:18px;background:#EAE5D6;border-left:3px solid var(--green);padding:14px 18px;font-size:13.5px;line-height:1.6;color:var(--ink2)}
+.tk .caveat b{color:var(--ink)}
+.tk svg text{font-family:'Work Sans',sans-serif}
+.tk .tile{cursor:pointer}
+.tk .tile rect{stroke:var(--surface);stroke-width:2}
+.tk .tile.sel rect{stroke:var(--ink);stroke-width:2.5}
+.tk .row{cursor:pointer}
+.tk .row:hover .hit,.tk .row.sel .hit{fill:rgba(27,42,48,.05)}
+.tk .row.sel .lbl{font-weight:600;fill:var(--ink)}
+/* tooltip */
+.tk-tip{position:fixed;z-index:100;pointer-events:none;background:#1A1C1A;color:#F3F0E6;padding:10px 12px;border-radius:2px;font:13px/1.45 'Work Sans',sans-serif;max-width:280px;box-shadow:0 4px 14px rgba(0,0,0,.18);opacity:0;transition:opacity .08s}
+.tk-tip b{font-weight:600}
+.tk-tip .v{font-family:'Barlow Condensed',sans-serif;font-size:20px;display:block;margin:2px 0}
+.tk-tip .m{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#A9BCC1;display:block;margin-top:4px}
+/* tables */
+.tk table.dt{width:100%;border-collapse:collapse;font-size:14px}
+.tk table.dt th{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#56636a;text-align:left;padding:10px 10px;border-bottom:1px solid #C9C3B0;font-weight:500}
+.tk table.dt td{padding:9px 10px;border-bottom:1px solid var(--rule);color:var(--ink2);vertical-align:top}
+.tk table.dt td.num,.tk table.dt th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tk table.dt td.st{color:var(--ink)}
+.tk table.dt tr.grp td{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);padding-top:22px;border-bottom:1px solid #C9C3B0}
+.tk table.dt .note{font-size:12px;color:var(--faint)}
+.tk .tablewrap{max-height:560px;overflow:auto;border-top:1px solid var(--rule)}
+/* profile */
+.tk .profile-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:18px}
+/* findings */
+.tk .findings{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.tk .finding{padding:24px 0;border-top:1px solid var(--rule)}
+.tk .finding .k{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--amber);margin-bottom:6px}
+.tk .finding h3{font-family:'Barlow Condensed',sans-serif;font-weight:500;font-size:22px;line-height:1.3;margin:0 0 10px;color:var(--ink)}
+.tk .finding ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.65;color:var(--ink2)}
+.tk .finding li{margin:4px 0}
+.tk .finding p{font-size:14.5px;line-height:1.65;color:var(--ink2);margin:10px 0 0}
+.tk .finding p.cav{font-size:13px;color:var(--muted)}
+/* downloads */
+.tk .dl{display:flex;flex-wrap:wrap;gap:10px}
+.tk .btn{display:inline-block;font-size:14px;text-decoration:none;padding:11px 18px;border-radius:2px;border:1px solid var(--ink);color:var(--ink)}
+.tk .btn.solid{background:var(--ink);color:#F3F0E6}
+.tk .btn:hover{background:var(--green);border-color:var(--green);color:#F3F0E6}
+.tk .cite{font-family:'IBM Plex Mono',monospace;font-size:12.5px;line-height:1.7;background:#fff;border:1px solid var(--rule);padding:16px 18px;color:var(--ink2);margin-top:14px}
+.tk .twocol{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.tk .chartbox{width:100%;overflow:hidden}
+.tk .srcline{font-size:12.5px;color:var(--muted);margin-top:10px;line-height:1.55}
+.tk .srcline a{color:var(--green)}
+.tk .prose-md{max-width:760px;font-size:16px;line-height:1.75;color:#2c383e}
+.tk .prose-md h2{margin-top:1.8em}
+.tk .prose-md table{width:100%;border-collapse:collapse;font-size:14px;margin:1em 0}
+.tk .prose-md th,.tk .prose-md td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+.tk .prose-md code{font-family:'IBM Plex Mono',monospace;font-size:.85em;background:#EDE7D7;padding:1px 4px;border-radius:2px}
+.tk .prose-md a{color:var(--green)}
+@media (max-width:900px){
+  .tk .wrap{padding:40px 20px}
+  .tk .stats{grid-template-columns:1fr 1fr}
+  .tk .stat:nth-child(3){border-left:0;padding-left:0}
+  .tk .stat:nth-child(n+3){border-top:1px solid var(--rule)}
+  .tk .explorer,.tk .findings,.tk .twocol{grid-template-columns:1fr}
+  .tk h2{font-size:27px}
+  .tk label.ctl,.tk select{width:100%;min-width:0}
+  .tk .controls{flex-direction:column;align-items:stretch}
+  .tk table.dt{font-size:13px}
+  .tk table.dt th:nth-child(5),.tk table.dt td:nth-child(5){display:none}
+  .tk .stat .n{font-size:30px}
+}
+.tk .prose-md>h2:first-child{margin-top:0}
