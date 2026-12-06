@@ -1,0 +1,44 @@
+*{box-sizing:border-box}body{margin:0}
+.page-head{position:relative;overflow:hidden;border-bottom:1px solid #1A1C1A;background-color:#F3F0E6;background-image:linear-gradient(rgba(26,28,26,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(26,28,26,.07) 1px,transparent 1px),linear-gradient(rgba(26,28,26,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(26,28,26,.035) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+.wrap{max-width:1180px;margin:0 auto;padding-left:48px;padding-right:48px}
+.kicker{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:#92400E;margin-bottom:16px;display:inline-block;background:#F3F0E6;padding:2px 0}
+.page-head h1{font-family:'Barlow Condensed',sans-serif;font-weight:500;font-size:48px;line-height:1.08;letter-spacing:-.015em;margin:0 0 14px;max-width:24ch}
+.page-head .lede{font-size:16.5px;color:#4a565c;max-width:62ch;line-height:1.6;margin:0}
+.post-list{list-style:none;margin:0;padding:0}
+.post-list li{display:grid;grid-template-columns:130px 1fr;gap:28px;padding:28px 0;border-top:1px solid #1A1C1A}
+.post-list li:last-child{border-bottom:1px solid #1A1C1A}
+.post-date{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#9a9382;padding-top:6px}
+.post-list a.t{font-family:'Barlow Condensed',sans-serif;font-size:26px;line-height:1.25;color:#1A1C1A;text-decoration:none}
+.post-list a.t:hover{color:#92400E}
+.post-list p{font-size:15px;line-height:1.65;color:#4a565c;margin:8px 0 10px;max-width:70ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-family:'IBM Plex Mono',monospace;font-size:11px;color:#2F3E32;border:1px solid #c5d3ca;background:#eef3ef;padding:3px 9px;border-radius:2px}
+.empty{font-family:'Work Sans',sans-serif;font-style:italic;font-size:20px;color:#6b7177;padding:28px 0;border-top:1px solid #1A1C1A}
+.meta{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#6b7177;margin-top:18px}
+.prose{max-width:720px;margin:0 auto;font-size:17.5px;line-height:1.78;color:#2c383e}
+.prose h2{font-family:'Barlow Condensed',sans-serif;font-weight:500;font-size:30px;line-height:1.2;color:#1A1C1A;margin:2.2em 0 .6em}
+.prose h3{font-family:'Barlow Condensed',sans-serif;font-weight:500;font-size:23px;color:#1A1C1A;margin:1.8em 0 .5em}
+.prose p{margin:0 0 1.15em}
+.prose a{color:#2F3E32;text-decoration:underline;text-underline-offset:3px}
+.prose a:hover{color:#92400E}
+.prose strong{color:#1A1C1A}
+.prose ul,.prose ol{padding-left:1.3em;margin:0 0 1.2em}
+.prose li{margin:.3em 0}
+.prose blockquote{margin:1.6em 0;padding:4px 0 4px 22px;border-left:3px solid #92400E;font-family:'Work Sans',sans-serif;font-style:italic;font-size:21px;color:#2F3E32}
+.prose img{display:block;max-width:100%;height:auto;margin:1.8em auto;border:1px solid #C9C3B0;border-radius:2px}
+.prose figure{margin:1.8em 0}.prose figcaption{font-size:13.5px;color:#6b7177;text-align:center;margin-top:-1.2em}
+.prose code{font-family:'IBM Plex Mono',monospace;font-size:.86em;background:#EDE7D7;padding:2px 5px;border-radius:2px}
+.prose pre{background:#1A1C1A;color:#E7E0CF;padding:18px 20px;border-radius:2px;overflow-x:auto;font-size:14px;line-height:1.6}
+.prose pre code{background:none;padding:0;color:inherit}
+.prose table{width:100%;border-collapse:collapse;margin:1.6em 0;font-size:15px}
+.prose th,.prose td{text-align:left;padding:9px 12px;border-bottom:1px solid #1A1C1A}
+.prose th{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#56636a}
+.prose hr{border:0;border-top:1px solid #1A1C1A;margin:2.4em 0}
+.post-foot{max-width:720px;margin:56px auto 0;padding-top:24px;border-top:1px solid #1A1C1A;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-family:'IBM Plex Mono',monospace;font-size:13px}
+.post-foot a{color:#2F3E32;text-decoration:none}.post-foot a:hover{color:#92400E}
+@media (max-width:860px){
+  .wrap{padding-left:20px;padding-right:20px}
+  .page-head h1{font-size:36px}
+  .post-list li{grid-template-columns:1fr;gap:6px}
+  .prose{font-size:17px}
+}
